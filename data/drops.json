@@ -1,285 +1,28 @@
 {
- "updated_at": "2026-12-07T00:39:22Z",
+ "updated_at": "2026-12-07T08:49:25Z",
  "ok": true,
  "source": "twitch-gql",
- "source_updated": "2026-12-07T00:39:22Z",
+ "source_updated": "2026-12-07T08:49:25Z",
  "counts": {
-  "total": 77,
+  "total": 76,
   "upcoming": 0,
-  "active": 77,
+  "active": 76,
   "game_drops": 63,
-  "platform": 14,
+  "platform": 13,
   "badges": 1,
-  "fechadas_descartadas": 103,
-  "so_canais_escolhidos": 7,
-  "badges_de_canal": 96,
+  "fechadas_descartadas": 96,
+  "so_canais_escolhidos": 6,
+  "badges_de_canal": 90,
   "so_sub": 10,
   "sem_permissao_info": 0,
   "fora_da_lista": 0,
-  "categorias_olhadas": 187,
-  "categorias_com_drop": 115,
-  "canais_perguntados": 531,
-  "vistas_agora": 69,
+  "categorias_olhadas": 194,
+  "categorias_com_drop": 116,
+  "canais_perguntados": 486,
+  "vistas_agora": 68,
   "lembradas": 0
  },
  "campaigns": [
-  {
-   "id": "fe515525-de11-4ac9-9604-7fd7aadd6a17",
-   "name": "RiichiCity Drops 26 Dec.",
-   "status": "ACTIVE",
-   "start_at": "2026-12-01T01:00:00Z",
-   "end_at": "2026-12-07T00:59:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/aecee0c6-4dd5-4985-91f2-07ff2d5a4d90.png",
-   "details_url": "https://mahjong-jp.com/ugc/twitch?act=511001",
-   "game": "Riichi City",
-   "game_slug": "riichi-city",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/84504405_IGDB-120x160.jpg",
-   "availability": "open",
-   "channels": [],
-   "canais_permitidos": 0,
-   "required_minutes": 15,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 15 min",
-   "reward_type": "game",
-   "tipo_premio": "game",
-   "rewards": [
-    {
-     "name": "Coins×5,000",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/248e6fde-b45d-4960-8a08-94484b8aef82.png",
-     "minutes": 15,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Epic Gift Mystery Box",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0e0791de-db2e-4d28-8d28-fd0da2ea57c4.png",
-     "minutes": 20,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Coins×10,000",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a1386823-844f-407e-81d3-2fec451b6118.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Gift Box - Awakening",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b2afa375-e716-4022-9b7b-c03a649f756e.png",
-     "minutes": 45,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Tile Mystery Box",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e753a734-c331-4569-aacd-4c02812fd949.png",
-     "minutes": 60,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    }
-   ],
-   "dono": "Formirai Co., Ltd.",
-   "descricao": "Welcome to the first-ever Riichi City Twitch Drops! 🎉 \n\nDuration: Dec 1, 2026 10:00 AM - Dec 7, 2026, 09:59 AM (UTC+9) \n\nHow to participate: Simply tune in and watch participating Riichi City live str",
-   "src": "twitch-gql",
-   "canais_vistos": [
-    "mr_mortified",
-    "cookiesandcream",
-    "kiasnassa",
-    "shantenzero",
-    "grayslateinthereal",
-    "frenzysenpai"
-   ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 8,
-   "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
-  },
-  {
-   "id": "7372eede-5b2e-4a1d-b7d6-85df329ac4b9",
-   "name": "JS2 Weekly 11.30",
-   "status": "ACTIVE",
-   "start_at": "2026-11-30T04:00:00Z",
-   "end_at": "2026-12-07T03:59:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/26e84724-aa72-426d-a1dc-e42b0f650b4d.png",
-   "details_url": "https://www.narakathegame.com/news/official/20250723/32172_1249209.html",
-   "game": "NARAKA: BLADEPOINT",
-   "game_slug": "naraka-bladepoint",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/515474_IGDB-120x160.jpg",
-   "availability": "open",
-   "channels": [],
-   "canais_permitidos": 0,
-   "required_minutes": 60,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 1h",
-   "reward_type": "game",
-   "tipo_premio": "game",
-   "rewards": [
-    {
-     "name": "Special Random Gift",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/5e195fb4-18a8-4700-8d30-fd628324dca6.png",
-     "minutes": 60,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    }
-   ],
-   "dono": "NetEase",
-   "descricao": "Watch livestreams to claim your drops!",
-   "src": "twitch-gql",
-   "canais_vistos": [
-    "narakabladepoint",
-    "blanctiger_",
-    "realinnerg",
-    "b3thjoy",
-    "weebabyfairy",
-    "tarakh3"
-   ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 11,
-   "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
-  },
-  {
-   "id": "eb8a4f2e-db23-4b3b-85e0-0298cc9ea670",
-   "name": "Madden 27 Zero Chill 12/6",
-   "status": "ACTIVE",
-   "start_at": "2026-12-06T05:00:00Z",
-   "end_at": "2026-12-07T04:59:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/c5918fbb-41da-4b37-8053-e60b11775a3b.png",
-   "details_url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-   "game": "Madden NFL 27",
-   "game_slug": "madden-nfl-27",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
-   "availability": "open",
-   "channels": [],
-   "canais_permitidos": 0,
-   "required_minutes": 15,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 15 min",
-   "reward_type": "game",
-   "tipo_premio": "game",
-   "rewards": [
-    {
-     "name": "Madden Twitch Pack",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/bca0f6f3-05cb-467c-b5c4-654b8a3579ea.png",
-     "minutes": 15,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Madden Twitch Pack",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/cecd62ec-516d-4b76-894a-a8de2041c85d.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    }
-   ],
-   "dono": "Electronic Arts",
-   "descricao": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team!",
-   "src": "twitch-gql",
-   "canais_vistos": [
-    "dottimus",
-    "goatgeezy",
-    "itssho",
-    "s_n_u_k_tv",
-    "shanelowkz1",
-    "tucksparrow"
-   ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 96,
-   "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
-  },
-  {
-   "id": "cb35d877-6cdc-469b-a540-a110082c829b",
-   "name": "DRAGON BALL LEGEND: Vol.1",
-   "status": "ACTIVE",
-   "start_at": "2026-11-21T05:00:00Z",
-   "end_at": "2026-12-07T05:59:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/c5c2ab45-bff9-473a-8707-6bc8c9cead3b.png",
-   "details_url": "https://dble.bn-ent.net/news/en/other/8381/",
-   "game": "Dragon Ball Legends",
-   "game_slug": "dragon-ball-legends",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/504921_IGDB-120x160.jpg",
-   "availability": "open",
-   "channels": [],
-   "canais_permitidos": 0,
-   "required_minutes": 15,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 15 min",
-   "reward_type": "game",
-   "tipo_premio": "game",
-   "rewards": [
-    {
-     "name": "Chrono Crystal x100",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/68879e89-9e53-41a6-8dba-033facb40319.png",
-     "minutes": 15,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Chrono Crystal x100",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a024eaa0-ee93-400b-a952-db261b844609.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Chrono Crystal x100",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1e48c280-af81-4afb-91bc-cdef6d767f20.png",
-     "minutes": 45,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "EN Tank +100 x3",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/964489c0-dd0f-4449-ba62-22bfba43a676.png",
-     "minutes": 60,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Chrono Crystal x100",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6f0c3bce-3116-4808-889a-dcb15e36da1a.png",
-     "minutes": 90,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Slot Remover x50",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/77e18c09-c291-4a4b-a7a2-d30bcb105979.png",
-     "minutes": 120,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Slot Remover x50",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/20e2e810-f51f-4f43-951a-d29d829ba3ad.png",
-     "minutes": 180,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    }
-   ],
-   "dono": "Bandai/Namco",
-   "descricao": "\"DRAGON BALL LEGENDS\" LEGENDS FESTIVAL 2026 Twitch Drops: Vol.1 is Here! \nDon't miss out on the chance to get in-game items such as Chrono Crystals!",
-   "src": "twitch-gql",
-   "canais_vistos": [
-    "eutaylorindo",
-    "zvg_",
-    "sspeecial",
-    "ssj_legendary",
-    "orangehultimate",
-    "64moni"
-   ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 8,
-   "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
-  },
   {
    "id": "61a1e283-6eea-41b1-9d20-3f7791e23b1c",
    "name": "Dragonfire 14 - #7/7",
@@ -313,17 +56,17 @@
    "descricao": "Earn exclusive rewards by watching Albion Online livestreams!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "africaalbion",
-    "snickerd0odle",
-    "feliperas",
-    "pescadordablack",
-    "elpoderosoking89",
-    "moltor_lol"
+    "froggyjolson",
+    "madfiks",
+    "blackazull",
+    "penbuxd",
+    "oatsoften",
+    "elpadrenoster"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 82,
+   "canais_na_categoria": 33,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "62f36373-c3bc-488e-8603-d5b2d14720b7",
@@ -358,17 +101,17 @@
    "descricao": "https://www.naeu.playblackdesert.com/News/Detail?groupContentNo=5878",
    "src": "twitch-gql",
    "canais_vistos": [
-    "yofamsteve",
-    "choice",
-    "trollzinha",
-    "kryszxt",
-    "z3r0_nick",
-    "the_1st_uchiha"
+    "quendya_",
+    "zatanaa",
+    "biceptimusprime",
+    "kishisaykome",
+    "bolnichka03",
+    "thecnsystem"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 94,
+   "canais_na_categoria": 82,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "25190902-6dea-486d-831b-d39cfb8d0fd1",
@@ -403,16 +146,17 @@
    "descricao": "Tune into any Fortnite stream on Twitch between 9 AM ET on Saturday, December 5 and 9 AM ET on Monday, December 7 to earn the Solid Gold Jonesy Outfit. Drop is not exclusive to this campaign and can b",
    "src": "twitch-gql",
    "canais_vistos": [
-    "tumblurr",
     "typicalgamer",
-    "prospering_vods",
-    "eomzo",
-    "beprofn"
+    "sypherpk",
+    "ache",
+    "burga",
+    "niiklaren",
+    "claxbit"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 98,
+   "canais_na_categoria": 94,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "09c71d15-32cf-4c06-bc86-340dbe094216",
@@ -461,17 +205,15 @@
    "descricao": "Arkheron Early Access Launch Drops! Look good while climbing the tower!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "captain_redtail",
-    "majkla03",
-    "xecrontv",
-    "filthyfaded420",
-    "killj0yt",
-    "black_km_"
+    "rayizzydo",
+    "rae600",
+    "sobo_gamers",
+    "sromo20"
    ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 15,
+   "canais_perguntados": 4,
+   "canais_na_categoria": 4,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "a50494c2-d29d-43b7-a627-09ab08e05a37",
@@ -513,15 +255,14 @@
    "descricao": "Festive Token Store #3",
    "src": "twitch-gql",
    "canais_vistos": [
-    "bizzord_",
-    "chilled_under",
-    "joaocoelho833",
-    "squuk"
+    "i__b_l_a_c_k__i",
+    "loqthu",
+    "mrjim8907"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 91,
+   "canais_na_categoria": 99,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "ed571b51-82f3-4208-b146-ed255574c083",
@@ -577,17 +318,17 @@
    "descricao": "Marbles on Stream is the most welcoming stream interactive experience where a streamer can run the game and welcome anyone in their chat to participate with \"!play\". That's it!\n\nJoin in for exclusive ",
    "src": "twitch-gql",
    "canais_vistos": [
-    "beauty",
-    "viperous",
+    "compto43",
     "msdopesauce",
-    "ufosextraterrestrialbeing",
-    "007theog",
-    "wildlifewill"
+    "imortalfrog",
+    "sastresillovaliente",
+    "deputydoggo42",
+    "007theog"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 90,
+   "canais_na_categoria": 63,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "cccb1e44-71a6-4d18-b859-b12d115a4741",
@@ -622,12 +363,13 @@
    "descricao": "Twitch’e özel Rise Online Mobile Twitch Ödülleri elde etmek için talimatları tamamlayın.",
    "src": "twitch-gql",
    "canais_vistos": [
+    "ladyfortunax",
     "craftologg"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 6,
+   "canais_na_categoria": 12,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "716e6743-2a6b-43d5-ac93-dcac90d35a5b",
@@ -662,14 +404,14 @@
    "descricao": "Cheer on your favorite creators as they join the fight against The Serpent and earn some sweet in-game rewards for watching!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "gericdraven",
+    "laststarfighter1984",
     "mainfraimill",
     "cm_baka"
    ],
    "canais_perguntados": 3,
    "canais_na_categoria": 3,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "be2b5dd9-cb17-43aa-b959-d2e3318df986",
@@ -725,17 +467,111 @@
    "descricao": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drop",
    "src": "twitch-gql",
    "canais_vistos": [
-    "mainquestt",
-    "somejoio",
-    "dohblwko1",
-    "henriquez1ka",
-    "exthrie",
-    "bcoooo"
+    "kyrielle",
+    "korzh_tb",
+    "old_titan",
+    "maybekite_",
+    "zeromizkun",
+    "wachiplays"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 10,
+   "canais_na_categoria": 6,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
+  },
+  {
+   "id": "3b5efb8c-82eb-4d65-8464-28fb779b27c3",
+   "name": "November Drops",
+   "status": "ACTIVE",
+   "start_at": "2026-12-07T00:00:00Z",
+   "end_at": "2026-12-07T23:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/c6e23103-5627-4eee-a241-e8486ce8eb27.png",
+   "details_url": "https://www.quinfall.com/twitch-drops",
+   "game": "The Quinfall",
+   "game_slug": "the-quinfall",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
+   "required_minutes": 180,
+   "requer_sub": false,
+   "subs_necessarios": 0,
+   "resgate": "assistir 3h",
+   "reward_type": "game",
+   "tipo_premio": "game",
+   "rewards": [
+    {
+     "name": "Twitch Reward Chest",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png",
+     "minutes": 180,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    }
+   ],
+   "dono": "Vawraek Technology",
+   "descricao": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
+   "src": "twitch-gql",
+   "canais_vistos": [
+    "mrfibbles",
+    "malbosaii2",
+    "malbosaii"
+   ],
+   "canais_perguntados": 3,
+   "canais_na_categoria": 3,
+   "vista_agora": true,
+   "visto_em": "2026-12-07T08:49:25Z"
+  },
+  {
+   "id": "a6057a3f-d616-4530-8bf5-0a25d4eb7bcc",
+   "name": "Madden 27 Zero Chill 12/7",
+   "status": "ACTIVE",
+   "start_at": "2026-12-07T05:00:00Z",
+   "end_at": "2026-12-08T04:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b9d453f1-cbe4-4783-a491-0760aac495cd.png",
+   "details_url": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+   "game": "Madden NFL 27",
+   "game_slug": "madden-nfl-27",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
+   "required_minutes": 15,
+   "requer_sub": false,
+   "subs_necessarios": 0,
+   "resgate": "assistir 15 min",
+   "reward_type": "game",
+   "tipo_premio": "game",
+   "rewards": [
+    {
+     "name": "Madden Twitch Pack",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/370baae9-07b4-4151-827c-81fdb2973c1d.png",
+     "minutes": 15,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    },
+    {
+     "name": "Madden Twitch Pack",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c56f4fe3-1ed1-4223-b1aa-e69fc5e3eb97.png",
+     "minutes": 30,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    }
+   ],
+   "dono": "Electronic Arts",
+   "descricao": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team!",
+   "src": "twitch-gql",
+   "canais_vistos": [
+    "dottimus",
+    "seriousmadden",
+    "heeytree",
+    "jgg_831",
+    "kevykev206",
+    "tytygunnz"
+   ],
+   "canais_perguntados": 6,
+   "canais_na_categoria": 94,
+   "vista_agora": true,
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "ade435a6-7e3f-4b13-a118-8f7691b280de",
@@ -798,14 +634,17 @@
    "descricao": "Close out the end of the Reign of Talon strong with competitive drives! Watch your favorite streamers earn their Drives and earn up to 500 competitive points.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "koraliita",
-    "jessieziinha",
-    "abyss64_"
+    "commanderx",
+    "meltonff",
+    "august",
+    "lsinhal",
+    "itspupsie",
+    "dnyan0505"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 94,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "c79d3f2b-2443-489d-bce7-1356b6bbe9dc",
@@ -945,13 +784,12 @@
    "descricao": "Hunting & Fishing Drops",
    "src": "twitch-gql",
    "canais_vistos": [
-    "hunt_club",
-    "dropsalerts"
+    "hunt_club"
    ],
-   "canais_perguntados": 2,
-   "canais_na_categoria": 2,
+   "canais_perguntados": 1,
+   "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "c967b125-94ba-4b34-831b-d0e2974fdc3b",
@@ -1021,13 +859,12 @@
    "descricao": "Watch your favorite streamers playing Ravendawn and get exclusive RavenPacks and Infusions! Call your friends, forge alliances, and venture into the new and epic world of Ravendawn!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "sfalcon_",
     "dearestchaos"
    ],
-   "canais_perguntados": 2,
-   "canais_na_categoria": 2,
+   "canais_perguntados": 1,
+   "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "9dcc3754-3e5f-4b9d-b6c8-fd5e34c5d46c",
@@ -1083,99 +920,99 @@
    "descricao": "Toy Stores open! What will you go shopping for?",
    "src": "twitch-gql",
    "canais_vistos": [
-    "littlewoodv1",
-    "blacktail522",
-    "jigsfall",
+    "michiganboomer",
+    "eromangasama",
+    "jeffriker",
     "hendersone8",
-    "l_bart_l_bg",
-    "stark_vision"
+    "stark_vision",
+    "tankhunterr2511"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 6,
+   "canais_na_categoria": 9,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
-   "id": "7e1f3c88-d8d0-4f12-95e3-0f4ce82c433d",
-   "name": "Closed Beta #4",
-   "status": "ACTIVE",
-   "start_at": "2026-12-05T16:00:00Z",
-   "end_at": "2026-12-08T15:59:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
-   "details_url": "https://streambakery.com",
-   "game": "Stream Bakery",
-   "game_slug": "stream-bakery",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/247207666_IGDB-120x160.jpg",
    "availability": "open",
-   "channels": [],
+   "canais_na_categoria": 2,
+   "canais_perguntados": 2,
    "canais_permitidos": 0,
-   "required_minutes": 30,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 30 min",
-   "reward_type": "game",
-   "tipo_premio": "game",
-   "rewards": [
-    {
-     "name": "Energy Level 5",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9f12301a-28dc-4a64-8a2d-7b3834b61e3c.png",
-     "minutes": 600,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Ingredients Basket",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/57bb6e6d-bf36-42ee-96bb-fd1670784d89.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Energy Level 2",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6cd91d83-d8f9-4a1f-a05f-b9bdeb6d41a6.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Cupcake",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/280d54d7-10fe-4f97-abda-f4ec96c396de.png",
-     "minutes": 60,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Energy Level 2",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6cd91d83-d8f9-4a1f-a05f-b9bdeb6d41a6.png",
-     "minutes": 60,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Gems Level 5",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1a6e2c9b-4ce2-43af-8fa8-3bfa60e8699f.png",
-     "minutes": 120,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Basic Station Parts x3",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/51a3e463-eabb-4edc-a941-c02928bc3de3.png",
-     "minutes": 240,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    }
-   ],
-   "dono": "Slightly Crusty Games",
-   "descricao": "Watch participating Stream Bakery channels during the Closed Beta to earn in-game rewards! The longer you watch, the more rewards you'll unlock.",
-   "src": "twitch-gql",
    "canais_vistos": [
     "meistar",
     "cbthagreat"
    ],
-   "canais_perguntados": 2,
-   "canais_na_categoria": 2,
-   "vista_agora": true,
+   "channels": [],
+   "descricao": "Watch participating Stream Bakery channels during the Closed Beta to earn in-game rewards! The longer you watch, the more rewards you'll unlock.",
+   "details_url": "https://streambakery.com",
+   "dono": "Slightly Crusty Games",
+   "end_at": "2026-12-08T15:59:59.999Z",
+   "game": "Stream Bakery",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/247207666_IGDB-120x160.jpg",
+   "game_slug": "stream-bakery",
+   "id": "7e1f3c88-d8d0-4f12-95e3-0f4ce82c433d",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
+   "name": "Closed Beta #4",
+   "requer_sub": false,
+   "required_minutes": 30,
+   "resgate": "assistir 30 min",
+   "reward_type": "game",
+   "rewards": [
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9f12301a-28dc-4a64-8a2d-7b3834b61e3c.png",
+     "minutes": 600,
+     "name": "Energy Level 5",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/57bb6e6d-bf36-42ee-96bb-fd1670784d89.png",
+     "minutes": 30,
+     "name": "Ingredients Basket",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6cd91d83-d8f9-4a1f-a05f-b9bdeb6d41a6.png",
+     "minutes": 30,
+     "name": "Energy Level 2",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/280d54d7-10fe-4f97-abda-f4ec96c396de.png",
+     "minutes": 60,
+     "name": "Cupcake",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6cd91d83-d8f9-4a1f-a05f-b9bdeb6d41a6.png",
+     "minutes": 60,
+     "name": "Energy Level 2",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1a6e2c9b-4ce2-43af-8fa8-3bfa60e8699f.png",
+     "minutes": 120,
+     "name": "Gems Level 5",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/51a3e463-eabb-4edc-a941-c02928bc3de3.png",
+     "minutes": 240,
+     "name": "Basic Station Parts x3",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    }
+   ],
+   "src": "twitch-gql",
+   "start_at": "2026-12-05T16:00:00Z",
+   "status": "ACTIVE",
+   "subs_necessarios": 0,
+   "tipo_premio": "game",
+   "vista_agora": false,
    "visto_em": "2026-12-07T00:39:22Z"
   },
   {
@@ -1232,17 +1069,17 @@
    "descricao": "Watch stream to earn in-game rewards. Before connecting your accounts, go to [Mahjong Soul > Settings > Other > User Center] to confirm your bound email address. More detailed information about Twitch",
    "src": "twitch-gql",
    "canais_vistos": [
-    "averagetrey",
-    "xsinstream222",
-    "ichigominaduki",
-    "muranieum",
-    "idesofapril",
-    "xiuoxiu1514"
+    "raisinnnnnn",
+    "icyfenix",
+    "nikkashouka",
+    "kilrosm",
+    "luowen0803",
+    "whydm07"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 13,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "a0a98fc0-ccc4-435c-bff4-877b5dc33902",
@@ -1305,17 +1142,17 @@
    "descricao": "Honkai: Star Rail Drops Campaign",
    "src": "twitch-gql",
    "canais_vistos": [
-    "jumadara1",
+    "normandyren",
+    "nekolivechiang",
     "pepperz09",
-    "curiosidadesia",
-    "mike_tha_sage",
-    "sunaomi1i",
-    "ur_didact"
+    "yoimiya_goldheart",
+    "vi08sooares",
+    "evanescja"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 38,
+   "canais_na_categoria": 35,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "796cabac-16a9-4d35-8efa-42394b7fe926",
@@ -1350,17 +1187,17 @@
    "descricao": "Rayman Legends Retold Launch is here! To celebrate, tune in to get an exclusive item: Kung Foot Collector Ball — 1 hour of watch time",
    "src": "twitch-gql",
    "canais_vistos": [
-    "stumptgamers",
-    "jade_hanami",
-    "vaikavt",
-    "stimpls_",
-    "ruimesempre",
-    "diego_dolphin"
+    "caitoplaysgames",
+    "ludaxyt",
+    "terry_levelmax",
+    "soyrexo",
+    "walcolmx",
+    "rantunam"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 51,
+   "canais_na_categoria": 14,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "628c947f-c66c-420e-ba40-851d6f41bf87",
@@ -1458,17 +1295,17 @@
    "descricao": "Watch Gray Zone Warfare’s Breakthrough update live on Twitch and earn exclusive Drops along the way. Experience AI 2.0, authentic combat, an enhanced health system, and more. Watch eligible Gray Zone ",
    "src": "twitch-gql",
    "canais_vistos": [
-    "thesaintglizzy",
-    "iiizwerg",
-    "tacticalcougar",
-    "sardogantr",
-    "bar_tanq",
-    "noretreatnosurrender555"
+    "robbohq",
+    "sketchy_sally",
+    "hexlizard",
+    "arcanum_angelfire",
+    "sicari0amable",
+    "heroichemi"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 80,
+   "canais_na_categoria": 47,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "101c5286-f541-4183-bfa7-dd8eea691ed9",
@@ -1524,17 +1361,17 @@
    "descricao": "The First Descendant's Season 4 Episode 2 is now available! Tune in to our Twitch livestreams and earn exclusive Drops while you watch. Don't miss out on all the rewards waiting for you.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "xalisa",
-    "kanjirusan",
-    "neiloch",
-    "xxassassingamexx",
-    "hesosavag3ttv",
-    "eedapupu"
+    "itzthegreek",
+    "ani_gaming2000",
+    "raise0819",
+    "1405top",
+    "haruyoki21",
+    "vitalym221"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 25,
+   "canais_na_categoria": 18,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "e1feed03-ea2e-4471-804c-98ae50bc2e18",
@@ -1583,15 +1420,13 @@
    "descricao": "Season 3 Twitch Drops are here! Watch HEAT on Twitch to earn a Vehicle XP Booster and a Booster Pack. Link your Twitch and Wargaming accounts to claim your rewards.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "lwet_",
     "jaraypunto",
-    "arymanson",
-    "tiberiumxwar"
+    "cptkagulescu"
    ],
-   "canais_perguntados": 4,
-   "canais_na_categoria": 4,
+   "canais_perguntados": 2,
+   "canais_na_categoria": 2,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "64081a54-0670-4d58-9e02-d208468f546e",
@@ -1647,15 +1482,12 @@
    "descricao": "Watch any channel with drops enabled on Twitch in the UFL category and get cool rewards!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "kekbi77",
-    "fatalcasuall",
-    "aitsaidhabib",
-    "pirata_club"
+    "kekbi77"
    ],
-   "canais_perguntados": 4,
-   "canais_na_categoria": 4,
+   "canais_perguntados": 1,
+   "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "21cf91ef-20d7-11f0-ac3d-0a58a9feac02",
@@ -1718,194 +1550,194 @@
    "descricao": "The V3.8 Wuthering Waves Twitch Drops event has commenced!  By streaming Wuthering Waves, you enable your viewers to claim multiple rewards, including the Astrite!  Hasten to broadcast Wuthering Waves",
    "src": "twitch-gql",
    "canais_vistos": [
-    "faello1",
-    "chawndo",
-    "inagikoppa",
-    "anbuswift",
-    "darkbloodsflame",
-    "bananadetetive19"
+    "hyper2374",
+    "narutsuuu",
+    "libardonii",
+    "jole077",
+    "shiroinu25",
+    "failsafe64"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 68,
+   "canais_na_categoria": 48,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
-   "availability": "open",
-   "canais_na_categoria": 94,
-   "canais_perguntados": 6,
-   "canais_permitidos": 0,
-   "canais_vistos": [
-    "mugod98"
-   ],
-   "channels": [],
-   "descricao": "Watch any AION 2 stream to earn exclusive in-game rewards.",
-   "details_url": "https://aion2.plaync.com/en-us/twitchdrops/index",
-   "dono": "NC",
-   "end_at": "2026-12-10T07:59:59.999Z",
-   "game": "AION 2",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/771448419_IGDB-120x160.jpg",
-   "game_slug": "aion-2",
    "id": "adcacfb0-ca55-49cf-9f65-56efbcfc9334",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ec337aa6-9d8f-48d2-933e-1ec0862a03b7.png",
    "name": "Daevasgiving",
-   "requer_sub": false,
+   "status": "ACTIVE",
+   "start_at": "2026-11-25T14:00:00Z",
+   "end_at": "2026-12-10T07:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ec337aa6-9d8f-48d2-933e-1ec0862a03b7.png",
+   "details_url": "https://aion2.plaync.com/en-us/twitchdrops/index",
+   "game": "AION 2",
+   "game_slug": "aion-2",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/771448419_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
    "required_minutes": 30,
+   "requer_sub": false,
+   "subs_necessarios": 0,
    "resgate": "assistir 30 min",
    "reward_type": "game",
+   "tipo_premio": "game",
    "rewards": [
     {
+     "name": "Resurrection Stone x15",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ff6fd873-bdcb-442c-97a5-bd652b2940c7.png",
      "minutes": 30,
-     "name": "Resurrection Stone x15",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Roasted Fogus x15",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9c1d9386-544b-469a-a23b-040c8d4968b4.png",
      "minutes": 60,
-     "name": "Roasted Fogus x15",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Customization Voucher x3",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/29620681-244b-42e2-a5b8-fc1185843951.png",
      "minutes": 120,
-     "name": "Customization Voucher x3",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Appearance Change x1",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0dee0380-d9f2-4a35-95d3-e5f9a88966f0.png",
      "minutes": 240,
-     "name": "Appearance Change x1",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Battle Enhance Scroll x20",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7049599c-bdeb-4b66-aee1-e8745563c254.png",
      "minutes": 360,
-     "name": "Battle Enhance Scroll x20",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Soul Codex: Reset x3",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/866ebb54-86a7-4934-9465-f9250d5d76f6.png",
      "minutes": 480,
-     "name": "Soul Codex: Reset x3",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Sync Stone (Unique) x6",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f9819f65-f7ad-44d9-af3c-4384ac173404.png",
      "minutes": 600,
-     "name": "Sync Stone (Unique) x6",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     }
    ],
+   "dono": "NC",
+   "descricao": "Watch any AION 2 stream to earn exclusive in-game rewards.",
    "src": "twitch-gql",
-   "start_at": "2026-11-25T14:00:00Z",
-   "status": "ACTIVE",
-   "subs_necessarios": 0,
-   "tipo_premio": "game",
-   "vista_agora": false,
-   "visto_em": "2026-12-07T00:10:21Z"
+   "canais_vistos": [
+    "usernamenotavailablefts"
+   ],
+   "canais_perguntados": 6,
+   "canais_na_categoria": 97,
+   "vista_agora": true,
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
-   "id": "6856c92c-028e-470b-aef3-beb357fd50d8",
-   "name": "Rumble Nov. '26 Drops",
-   "status": "ACTIVE",
-   "start_at": "2026-11-20T08:00:00Z",
-   "end_at": "2026-12-10T07:59:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/f86fb18d-36e1-4b94-9531-ed16e6d0fcbf.png",
-   "details_url": "https://sonicrumble.sega.com/special/twitch-drops/en/",
-   "game": "Sonic Rumble Party",
-   "game_slug": "sonic-rumble",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/1814419969_IGDB-120x160.jpg",
    "availability": "open",
-   "channels": [],
+   "canais_na_categoria": 2,
+   "canais_perguntados": 2,
    "canais_permitidos": 0,
-   "required_minutes": 15,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 15 min",
-   "reward_type": "game",
-   "tipo_premio": "game",
-   "rewards": [
-    {
-     "name": "Ring*3000",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fc0fddb6-4fc3-42e8-b0b7-5ab9890767ef.png",
-     "minutes": 15,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Tune-Up Wrench*300",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f5bf12ac-0492-4552-9e01-5c4b93858178.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Red Star Ring*100",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8b66507b-1029-4804-bf5c-9f3f1f0aa359.png",
-     "minutes": 60,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    }
-   ],
-   "dono": "SEGA",
-   "descricao": "November drops for Sonic Rumble Party!",
-   "src": "twitch-gql",
    "canais_vistos": [
     "devenandrockoon",
     "jenspinssgp"
    ],
-   "canais_perguntados": 2,
-   "canais_na_categoria": 2,
-   "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
-  },
-  {
-   "availability": "open",
-   "canais_na_categoria": 1,
-   "canais_perguntados": 1,
-   "canais_permitidos": 0,
-   "canais_vistos": [
-    "beckyyyyy"
-   ],
    "channels": [],
-   "descricao": "Think you can spot the winner before the first turn? Pick a marble and cheer it on in a participating Marble Racing Manager stream on Twitch. Even if your pick rolls in last, your watch time still cou",
-   "details_url": "https://marblemanager.fun/drops",
-   "dono": "Pixel by Pixel Studios",
-   "end_at": "2026-12-10T11:59:59.999Z",
-   "game": "Marble Racing Manager",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/1292861145_IGDB-120x160.jpg",
-   "game_slug": "marble-racing-manager",
-   "id": "8c296bbf-0a33-4368-bdfe-2f3fbb5654b8",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/5586a519-6c9f-48a7-b37e-6f612c3b8af2.png",
-   "name": "MRM Streamer Wars Round 5",
+   "descricao": "November drops for Sonic Rumble Party!",
+   "details_url": "https://sonicrumble.sega.com/special/twitch-drops/en/",
+   "dono": "SEGA",
+   "end_at": "2026-12-10T07:59:59.999Z",
+   "game": "Sonic Rumble Party",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/1814419969_IGDB-120x160.jpg",
+   "game_slug": "sonic-rumble",
+   "id": "6856c92c-028e-470b-aef3-beb357fd50d8",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/f86fb18d-36e1-4b94-9531-ed16e6d0fcbf.png",
+   "name": "Rumble Nov. '26 Drops",
    "requer_sub": false,
-   "required_minutes": 20,
-   "resgate": "assistir 20 min",
+   "required_minutes": 15,
+   "resgate": "assistir 15 min",
    "reward_type": "game",
    "rewards": [
     {
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/05f50f79-0407-4ef6-b3bf-74fc155faa14.png",
-     "minutes": 20,
-     "name": "Resource Chest",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fc0fddb6-4fc3-42e8-b0b7-5ab9890767ef.png",
+     "minutes": 15,
+     "name": "Ring*3000",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f5bf12ac-0492-4552-9e01-5c4b93858178.png",
+     "minutes": 30,
+     "name": "Tune-Up Wrench*300",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8b66507b-1029-4804-bf5c-9f3f1f0aa359.png",
+     "minutes": 60,
+     "name": "Red Star Ring*100",
      "subs": 0,
      "type": "DIRECT_ENTITLEMENT"
     }
    ],
    "src": "twitch-gql",
-   "start_at": "2026-12-04T12:00:00Z",
+   "start_at": "2026-11-20T08:00:00Z",
    "status": "ACTIVE",
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": false,
-   "visto_em": "2026-12-06T09:30:45Z"
+   "visto_em": "2026-12-07T00:39:22Z"
+  },
+  {
+   "id": "8c296bbf-0a33-4368-bdfe-2f3fbb5654b8",
+   "name": "MRM Streamer Wars Round 5",
+   "status": "ACTIVE",
+   "start_at": "2026-12-04T12:00:00Z",
+   "end_at": "2026-12-10T11:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/5586a519-6c9f-48a7-b37e-6f612c3b8af2.png",
+   "details_url": "https://marblemanager.fun/drops",
+   "game": "Marble Racing Manager",
+   "game_slug": "marble-racing-manager",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/1292861145_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
+   "required_minutes": 20,
+   "requer_sub": false,
+   "subs_necessarios": 0,
+   "resgate": "assistir 20 min",
+   "reward_type": "game",
+   "tipo_premio": "game",
+   "rewards": [
+    {
+     "name": "Resource Chest",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/05f50f79-0407-4ef6-b3bf-74fc155faa14.png",
+     "minutes": 20,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    }
+   ],
+   "dono": "Pixel by Pixel Studios",
+   "descricao": "Think you can spot the winner before the first turn? Pick a marble and cheer it on in a participating Marble Racing Manager stream on Twitch. Even if your pick rolls in last, your watch time still cou",
+   "src": "twitch-gql",
+   "canais_vistos": [
+    "beckyyyyy"
+   ],
+   "canais_perguntados": 1,
+   "canais_na_categoria": 1,
+   "vista_agora": true,
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "feb3deed-ad52-46f0-b102-65bfe3c8e3ce",
@@ -1947,17 +1779,17 @@
    "descricao": "Sharks are older than trees. The earliest sharks showed up about 450 million years ago. The first true trees didn't appear until roughly 385 million years ago, so sharks were swimming the oceans for t",
    "src": "twitch-gql",
    "canais_vistos": [
-    "lord_zath",
-    "statsbloke",
-    "semper_fly",
-    "operatorbacon_23",
-    "darthmerf",
-    "mongooser"
+    "trenlass",
+    "austriaone",
+    "daddydoggytv",
+    "phragulus",
+    "helldivergr",
+    "recipefactor"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 29,
+   "canais_na_categoria": 25,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "16f9e040-1108-4c7d-9307-8874337f0267",
@@ -1992,17 +1824,17 @@
    "descricao": "• Смотрите прямые трансляции в категории Mir korabley и получайте боевые задачи прямо в игре. • Подробности на портале «Мир кораблей».",
    "src": "twitch-gql",
    "canais_vistos": [
-    "gamer52undercover",
-    "alexy505",
-    "d0mowoi",
-    "chief_raiback",
-    "daddivlady",
-    "godsinsiho9"
+    "morfvk",
+    "kpectha9i__matb",
+    "komissar_kattan1",
+    "donneshi",
+    "brigadir24",
+    "chief_raiback"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 8,
+   "canais_na_categoria": 7,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "55fd2e54-b491-41e8-acb9-0c7f503d5aa3",
@@ -2073,16 +1905,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "mirukuforce",
-    "prodbydoma",
-    "aravavt",
-    "blvckdxp3",
-    "garbagetoy",
-    "al_luvplayz"
+    "vstephv",
+    "azuidan12",
+    "anguz_bruh",
+    "rafamartinsbr",
+    "garbagetoy"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 79,
+   "canais_na_categoria": 39,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "83099cc5-d7c4-48f5-86ff-88576ca784ef",
@@ -2152,17 +1984,17 @@
    "descricao": "Is your Twitch account connected to your Kabam ID?  Make sure you do that right away before claiming any rewards!  We'll see you..   In.. The...  Battlerealm!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "anabanana",
-    "voidhd999",
-    "333_ana",
-    "encablosa4tiktok",
-    "pookie2494",
-    "oreo3518"
+    "grit_warrior",
+    "aamirtausif",
+    "eamarvel",
+    "oreo3518",
+    "hbc_game",
+    "pookie2494"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 22,
+   "canais_na_categoria": 21,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "5fa9496e-38d4-48be-a88f-2496720f808b",
@@ -2237,7 +2069,7 @@
    "canais_perguntados": 1,
    "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "600cfd2e-67e5-4d40-a16b-96f06506217c",
@@ -2314,93 +2146,92 @@
    "descricao": "Viewers will receive 50 Wandering Market Coins for each two hours spent viewing participating streams. Watch to earn 7 drops for a total of 350 Wandering Market Coins for the week!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "haddix",
-    "smitegame",
-    "olly_97",
-    "serinitiy_",
-    "safecentar",
-    "locolux2210"
+    "soloortroll",
+    "xsan",
+    "theotheranother",
+    "imobjectify",
+    "crash4l5",
+    "bragslays"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 100,
+   "canais_na_categoria": 38,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
-   "availability": "open",
-   "canais_na_categoria": 2,
-   "canais_perguntados": 2,
-   "canais_permitidos": 0,
-   "canais_vistos": [
-    "kabloomiiy",
-    "xrosedreams"
-   ],
-   "channels": [],
-   "descricao": "LIMITED LAUNCH EXCLUSIVE - Demonic skins for all characters!",
-   "details_url": "https://nightcrew.upstart.games",
-   "dono": "Binary Spiders",
-   "end_at": "2026-12-12T15:59:59.999Z",
-   "game": "Night Crew",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/977181783_IGDB-120x160.jpg",
-   "game_slug": "night-crew",
    "id": "904ca319-27f6-4e7b-87c2-fece8381f91e",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/a8fdbc20-8cce-41c6-a19f-d40ddd961ce7.png",
    "name": "Exclusive Demon Skins",
-   "requer_sub": false,
+   "status": "ACTIVE",
+   "start_at": "2026-11-14T16:00:00Z",
+   "end_at": "2026-12-12T15:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/a8fdbc20-8cce-41c6-a19f-d40ddd961ce7.png",
+   "details_url": "https://nightcrew.upstart.games",
+   "game": "Night Crew",
+   "game_slug": "night-crew",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/977181783_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
    "required_minutes": 30,
+   "requer_sub": false,
+   "subs_necessarios": 0,
    "resgate": "assistir 30 min",
    "reward_type": "game",
+   "tipo_premio": "game",
    "rewards": [
     {
+     "name": "Demonic Scientist",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4c2b962b-2f70-453d-aa3d-9c07d11ed065.png",
      "minutes": 30,
-     "name": "Demonic Scientist",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Demonic Medium",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/05aed634-8072-4900-8b43-f392974e6802.png",
      "minutes": 60,
-     "name": "Demonic Medium",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Demonic Veteran",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/33cb93a4-954a-4d85-8082-075c326b5f32.png",
      "minutes": 90,
-     "name": "Demonic Veteran",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Demonic Hippie",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2c54bf1e-72af-47c7-aec9-550df3f7584d.png",
      "minutes": 120,
-     "name": "Demonic Hippie",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Demonic Jock",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/73958d14-de99-4abf-a2c8-7c66c59fb7ee.png",
      "minutes": 150,
-     "name": "Demonic Jock",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "Demonic Metal Head",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a6627468-a025-4c16-80e4-28503014072b.png",
      "minutes": 180,
-     "name": "Demonic Metal Head",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     }
    ],
+   "dono": "Binary Spiders",
+   "descricao": "LIMITED LAUNCH EXCLUSIVE - Demonic skins for all characters!",
    "src": "twitch-gql",
-   "start_at": "2026-11-14T16:00:00Z",
-   "status": "ACTIVE",
-   "subs_necessarios": 0,
-   "tipo_premio": "game",
-   "vista_agora": false,
-   "visto_em": "2026-12-06T22:46:26Z"
+   "canais_vistos": [
+    "thechicanugget"
+   ],
+   "canais_perguntados": 1,
+   "canais_na_categoria": 1,
+   "vista_agora": true,
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "73a2d6a2-115f-4a0b-9a6a-979557dcc89e",
@@ -2442,17 +2273,17 @@
    "descricao": "Celebrate the release of Subnautica 2's Tar Trek update.\n\n*The items are provided as a blueprint and can be installed inside your base using the Habitat Builder Tool.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "khloecosmos",
-    "kyngkiino",
-    "park_jom",
-    "surprisegoblin2",
-    "neomoni",
-    "cyosisna"
+    "kaleystrawberry",
+    "daziras",
+    "papipupepopoko",
+    "wonkiestgames",
+    "seabunny_bread",
+    "dragonexcs"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 91,
+   "canais_na_categoria": 41,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "44a3ea4d-6bd9-4079-9784-c44ae8ffb1d9",
@@ -2509,16 +2340,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "mozzyauzzy",
-    "hypefawx",
-    "sir_richard_satchel",
+    "datdaddyzaddy",
+    "komugisui",
+    "impars",
     "loulabelle94",
-    "nimsil_",
     "ambress13"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 8,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "03b4ee27-3aac-4d60-98f2-fb7225337744",
@@ -2553,78 +2384,193 @@
    "descricao": "Earning this reward is simple. You only need to link your IOI Account to your Twitch account and then watch a cumulative 1 hour of HITMAN World of Assassination on Twitch during the drop campaign dura",
    "src": "twitch-gql",
    "canais_vistos": [
+    "genp",
     "theharryn",
     "nytmare_95",
-    "chaoswilda",
-    "nikotino7",
-    "taco_223_",
-    "scz_one"
+    "owen_anderson1",
+    "freedomdoesthings",
+    "random_gtv"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 14,
+   "canais_na_categoria": 11,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
-   "availability": "open",
-   "canais_na_categoria": 1,
-   "canais_perguntados": 1,
-   "canais_permitidos": 0,
-   "canais_vistos": [
-    "dropsalerts"
-   ],
-   "channels": [],
-   "descricao": "Watch the official Mobile Dungeon stream on Twitch to obtain unique Drops.",
-   "details_url": "https://playa-games.helpshift.com/hc/faq/463-twitch-drops/",
-   "dono": "Playa-Games",
-   "end_at": "2026-12-13T21:59:59.999Z",
-   "game": "Mobile Dungeon",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/383199964_IGDB-120x160.jpg",
-   "game_slug": "mobile-dungeon",
    "id": "9e32d1c4-7244-4de8-b042-d762f7efa20f",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/4bddf83a-97e4-4afa-a163-a1db0d611cd1.png",
    "name": "MD Drops Set 2",
-   "requer_sub": false,
+   "status": "ACTIVE",
+   "start_at": "2026-12-07T00:00:00Z",
+   "end_at": "2026-12-13T21:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/4bddf83a-97e4-4afa-a163-a1db0d611cd1.png",
+   "details_url": "https://playa-games.helpshift.com/hc/faq/463-twitch-drops/",
+   "game": "Mobile Dungeon",
+   "game_slug": "mobile-dungeon",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/383199964_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
    "required_minutes": 30,
+   "requer_sub": false,
+   "subs_necessarios": 0,
    "resgate": "assistir 30 min",
    "reward_type": "game",
+   "tipo_premio": "game",
    "rewards": [
     {
+     "name": "75x Crystal",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8ca931d5-3af6-4bf3-9cbc-e2a6002e9cff.png",
      "minutes": 30,
-     "name": "75x Crystal",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "12x Thirst for Adventure",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f43ac16d-8968-4506-a11b-27cc33c5d880.png",
      "minutes": 60,
-     "name": "12x Thirst for Adventure",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "4x Dungeon Key",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/db65ae4d-ba20-4304-833b-ff69f8933ccf.png",
      "minutes": 90,
-     "name": "4x Dungeon Key",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     },
     {
+     "name": "5x Arena Ticket",
      "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/235d32f7-85a2-416c-b920-1a56b0cae056.png",
      "minutes": 120,
-     "name": "5x Arena Ticket",
-     "subs": 0,
-     "type": "DIRECT_ENTITLEMENT"
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
     }
    ],
+   "dono": "Playa-Games",
+   "descricao": "Watch the official Mobile Dungeon stream on Twitch to obtain unique Drops.",
    "src": "twitch-gql",
-   "start_at": "2026-12-07T00:00:00Z",
+   "canais_vistos": [
+    "schweinsdrops"
+   ],
+   "canais_perguntados": 1,
+   "canais_na_categoria": 1,
+   "vista_agora": true,
+   "visto_em": "2026-12-07T08:49:25Z"
+  },
+  {
+   "id": "1deb1a0c-1d43-4808-b433-d43b5ef0ee12",
+   "name": "26.12 Patch",
    "status": "ACTIVE",
+   "start_at": "2026-12-07T08:00:00Z",
+   "end_at": "2026-12-14T01:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ce49ae09-e916-463a-b675-8b3644849c0c.png",
+   "details_url": "https://beta.legiontd2.com/twitchdrops/",
+   "game": "Legion TD 2",
+   "game_slug": "legion-td-2",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/493489_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
+   "required_minutes": 60,
+   "requer_sub": false,
    "subs_necessarios": 0,
+   "resgate": "assistir 1h",
+   "reward_type": "game",
    "tipo_premio": "game",
-   "vista_agora": false,
-   "visto_em": "2026-12-07T00:24:18Z"
+   "rewards": [
+    {
+     "name": "2000 Essence",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b2787d17-5ea2-4f4e-a369-420f4e5886c9.png",
+     "minutes": 60,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    },
+    {
+     "name": "4000 Essence",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f6f227ee-c922-449e-b7b2-220054b44aa2.png",
+     "minutes": 120,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    },
+    {
+     "name": "Random Card",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/41813476-fffc-45b9-99a6-1c1517354e98.png",
+     "minutes": 240,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    },
+    {
+     "name": "1000 Premium Essence",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2dea1f19-d013-4aae-a1dc-f2aad3ac1ad1.png",
+     "minutes": 480,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    },
+    {
+     "name": "Random Secret Card",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e9050b24-40ef-4e4b-ad19-12a56bf0b313.png",
+     "minutes": 720,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    }
+   ],
+   "dono": "AutoAttack Games",
+   "descricao": "Patch Release Twitch Drops for v26.12, Happy Holidays!",
+   "src": "twitch-gql",
+   "canais_vistos": [
+    "f3yhth",
+    "zarcz15",
+    "koolman1998",
+    "dakucrew"
+   ],
+   "canais_perguntados": 4,
+   "canais_na_categoria": 4,
+   "vista_agora": true,
+   "visto_em": "2026-12-07T08:49:25Z"
+  },
+  {
+   "id": "7a921d62-4a6a-41a5-83df-2aa71e49c89f",
+   "name": "JS2 Weekly 12.7",
+   "status": "ACTIVE",
+   "start_at": "2026-12-07T04:00:00Z",
+   "end_at": "2026-12-14T03:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ae869c73-2046-4766-9544-51ec88b78f8a.png",
+   "details_url": "https://www.narakathegame.com/news/official/20250723/32172_1249209.html",
+   "game": "NARAKA: BLADEPOINT",
+   "game_slug": "naraka-bladepoint",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/515474_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
+   "required_minutes": 60,
+   "requer_sub": false,
+   "subs_necessarios": 0,
+   "resgate": "assistir 1h",
+   "reward_type": "game",
+   "tipo_premio": "game",
+   "rewards": [
+    {
+     "name": "Special Random Gift",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/5e195fb4-18a8-4700-8d30-fd628324dca6.png",
+     "minutes": 60,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    }
+   ],
+   "dono": "NetEase",
+   "descricao": "Watch livestreams to claim your drops!",
+   "src": "twitch-gql",
+   "canais_vistos": [
+    "stayfocuskacchan1012",
+    "numzzza",
+    "blamecanada3",
+    "thisissi232",
+    "tessaliss"
+   ],
+   "canais_perguntados": 6,
+   "canais_na_categoria": 13,
+   "vista_agora": true,
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "ca4a8326-ec39-4203-a12d-aeb84b9fa6ff",
@@ -2659,17 +2605,17 @@
    "descricao": "Watch for 1 hour and claim the Odessen Poster Decoration",
    "src": "twitch-gql",
    "canais_vistos": [
-    "qtkedi",
-    "etess_ttv",
-    "twiggpt",
-    "drag0nassassin8",
-    "cipherni",
-    "bladestinger"
+    "ponieass",
+    "nevercared40",
+    "dimensioncutter",
+    "mandomandaloriangg",
+    "gothique01",
+    "rob420wars"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 14,
+   "canais_na_categoria": 10,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "dd930dcd-2a02-4d19-aef9-b94a4c297dd4",
@@ -2705,16 +2651,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "rob2628",
-    "elotrix",
-    "daniel_gallante",
-    "daniellol0_0",
-    "3shai",
-    "kermix068"
+    "cliptis",
+    "onlynastyttv",
+    "papa_calli",
+    "huntermustdie86",
+    "agfeuft"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 95,
+   "canais_na_categoria": 99,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "f9a1b3f2-57c7-42b4-afa3-675c1354a8f0",
@@ -2763,17 +2709,12 @@
    "descricao": "Grab a few Twitch Drops to celebrate the launch of our latest Rival, Burnette! Earn her Purple Palette plus Aether coins and bucks for watching Rivals streams with drops enabled from 12/1 - 12/15.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "zekehere",
-    "whiisprs",
-    "spitcrush",
-    "sapphiregmd",
-    "opixer",
-    "sophiloroa"
+    "bebop_munny"
    ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 12,
+   "canais_perguntados": 1,
+   "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "availability": "open",
@@ -2884,56 +2825,56 @@
    "descricao": "Join the streamer subscription program and earn high-value rewards.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "gorilla",
-    "poach",
-    "renran_",
-    "sugoysugoy",
+    "bbreadman",
+    "siingsong",
+    "prorock",
+    "ll_scorp1on_ll",
     "garang_nyaa",
-    "vasii43"
+    "izya0"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 65,
+   "canais_na_categoria": 72,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
-   "id": "be0dd572-c2ba-4c48-95d6-f45bceb98cea",
-   "name": "Last Pirates Viewer Skin",
-   "status": "ACTIVE",
-   "start_at": "2026-12-01T00:00:00Z",
-   "end_at": "2026-12-20T23:59:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/097fd296-5028-4460-b086-7acc12552530.png",
-   "details_url": "https://drops.retrostylegroup.com/",
-   "game": "Last Pirates: Die Together",
-   "game_slug": "last-pirates",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/350287257_IGDB-120x160.jpg",
    "availability": "open",
-   "channels": [],
+   "canais_na_categoria": 1,
+   "canais_perguntados": 1,
    "canais_permitidos": 0,
-   "required_minutes": 120,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 2h",
-   "reward_type": "game",
-   "tipo_premio": "game",
-   "rewards": [
-    {
-     "name": "Twitch Viewer Skin",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1f324e64-03de-4e66-b35f-27d0cb47c5d1.png",
-     "minutes": 120,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    }
-   ],
-   "dono": "RetroStyle Games",
-   "descricao": "Stream Last Pirates: Die Together with Drops on and your viewers earn the Viewer skin, a purple suit covered in chat bubbles, pixel hearts and GG icons. It's Twitch-only and can't be bought in the gam",
-   "src": "twitch-gql",
    "canais_vistos": [
     "shreddiefreddy"
    ],
-   "canais_perguntados": 1,
-   "canais_na_categoria": 1,
-   "vista_agora": true,
+   "channels": [],
+   "descricao": "Stream Last Pirates: Die Together with Drops on and your viewers earn the Viewer skin, a purple suit covered in chat bubbles, pixel hearts and GG icons. It's Twitch-only and can't be bought in the gam",
+   "details_url": "https://drops.retrostylegroup.com/",
+   "dono": "RetroStyle Games",
+   "end_at": "2026-12-20T23:59:59.999Z",
+   "game": "Last Pirates: Die Together",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/350287257_IGDB-120x160.jpg",
+   "game_slug": "last-pirates",
+   "id": "be0dd572-c2ba-4c48-95d6-f45bceb98cea",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/097fd296-5028-4460-b086-7acc12552530.png",
+   "name": "Last Pirates Viewer Skin",
+   "requer_sub": false,
+   "required_minutes": 120,
+   "resgate": "assistir 2h",
+   "reward_type": "game",
+   "rewards": [
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1f324e64-03de-4e66-b35f-27d0cb47c5d1.png",
+     "minutes": 120,
+     "name": "Twitch Viewer Skin",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    }
+   ],
+   "src": "twitch-gql",
+   "start_at": "2026-12-01T00:00:00Z",
+   "status": "ACTIVE",
+   "subs_necessarios": 0,
+   "tipo_premio": "game",
+   "vista_agora": false,
    "visto_em": "2026-12-07T00:39:22Z"
   },
   {
@@ -2983,17 +2924,17 @@
    "descricao": "Earn exclusive Twitch Drops by watching any channel streaming Dead by Daylight between November 24 - December 31 to celebrate the release of the new Terrifier Chapter.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "zerbs",
-    "facuuparejas",
-    "momoseventh",
-    "dewbieaddict_ttv",
-    "angrypug247",
-    "xuan10251218"
+    "not_bxrlos",
+    "natuaru",
+    "rowan",
+    "geztrlx",
+    "sgtmonke141",
+    "most_hatedgirl"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 94,
+   "canais_na_categoria": 85,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "523c63f8-d18c-4cad-8ca6-ad2500fee934",
@@ -3056,17 +2997,17 @@
    "descricao": "Join the Arknights: Endfield Twitch Drops event and treat your community to exclusive rewards just for watching!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "pocketchalk",
     "icoffee_",
-    "namipew",
-    "coratha_branwen",
-    "jaypea3_92",
-    "lucas_nenem"
+    "tessaverminn",
+    "zodawbalduo",
+    "an9uk",
+    "lv_11_8",
+    "nelerka"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 28,
+   "canais_na_categoria": 16,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "01ea8f5f-9a33-4218-94cb-71169aeecf55",
@@ -3129,17 +3070,17 @@
    "descricao": "V3.4 Zenless Zone Zero",
    "src": "twitch-gql",
    "canais_vistos": [
-    "jstern25",
-    "lilia",
-    "muten_q",
-    "nbnxassassin",
-    "rocky19991",
-    "pyro420_ttv"
+    "dorimioo",
+    "hoshizorattv",
+    "nextyelloow",
+    "kr_medic",
+    "sasori1213",
+    "arrowolf"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 88,
+   "canais_na_categoria": 87,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "a67d3f57-02bd-4b1e-817a-fa917c9c8f90",
@@ -3209,17 +3150,17 @@
    "descricao": "Watch Infinity Nikki on Twitch and earn exclusive in-game rewards! Watch Time Rewards: ⏱️ Watch 15 mins – Diamond ×10 ⏱️ Watch 30 mins – Diamond ×20 ⏱️ Watch 45 mins – Bling ×20,000 ⏱️ Watch 1 hour – ",
    "src": "twitch-gql",
    "canais_vistos": [
-    "itsianwatson",
-    "toastiibear",
-    "namo",
-    "lamanluz",
-    "sweettinsomnia",
-    "aspriel13"
+    "itsmintyvt",
+    "alyjosa",
+    "sophynixvt",
+    "spouderentvods",
+    "lightskinnednoob",
+    "baphibeetle"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 33,
+   "canais_na_categoria": 14,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "d0fca13c-f7cb-4256-9679-29cfa858411c",
@@ -3296,15 +3237,17 @@
    "descricao": "Important: Connect your Twitch account to your Blue Protocol: Star Resonance game account via the Drops connection page BEFORE claiming your Drops rewards.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "noranekokuro0105",
+    "lilbeefy",
+    "takahasi_sun",
     "dropscopetv",
-    "ttv_yurizuzu",
-    "zygez"
+    "pkmn_professoroak",
+    "izuhaku_",
+    "xingyezi0424"
    ],
-   "canais_perguntados": 4,
-   "canais_na_categoria": 4,
+   "canais_perguntados": 6,
+   "canais_na_categoria": 6,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "81832932-b560-4727-9fb3-5526f44c3815",
@@ -3362,15 +3305,13 @@
    "canais_vistos": [
     "elodiieplays",
     "ginnii99",
-    "galentome",
-    "ratcaille_officiel",
-    "dragonsmoke420",
-    "cach0rro_tv"
+    "terengineer",
+    "dropsalerts"
    ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 6,
+   "canais_perguntados": 4,
+   "canais_na_categoria": 4,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "availability": "open",
@@ -3536,246 +3477,246 @@
    "canais_perguntados": 1,
    "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
+  },
+  {
+   "id": "93fd5df5-362c-4297-bd57-a13f870d3668",
+   "name": "December 2026",
+   "status": "ACTIVE",
+   "start_at": "2026-12-01T00:00:00Z",
+   "end_at": "2026-12-28T23:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/a61c3dd8-d7ee-465f-9329-c986bd4dfcdb.png",
+   "details_url": "https://wolvesville.com/",
+   "game": "Wolvesville",
+   "game_slug": "wolvesville",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/615993466_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
+   "required_minutes": 60,
+   "requer_sub": false,
+   "subs_necessarios": 0,
+   "resgate": "assistir 1h",
+   "reward_type": "game",
+   "tipo_premio": "game",
+   "rewards": [
+    {
+     "name": "Twitch mask",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/501dde93-32cd-4d67-9cd6-de2c15ca8d07.png",
+     "minutes": 60,
+     "type": "DIRECT_ENTITLEMENT",
+     "subs": 0
+    }
+   ],
+   "dono": "Wolvesville",
+   "descricao": "Unlock the limited Twitch December item! You'll need to link your Twitch account with Wolvesville for this to work.",
+   "src": "twitch-gql",
+   "canais_vistos": [
+    "riverglitched"
+   ],
+   "canais_perguntados": 1,
+   "canais_na_categoria": 1,
+   "vista_agora": true,
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "availability": "open",
-   "canais_na_categoria": 1,
-   "canais_perguntados": 1,
+   "canais_na_categoria": 2,
+   "canais_perguntados": 2,
    "canais_permitidos": 0,
    "canais_vistos": [
-    "aquawapa"
+    "zeromizkun",
+    "theoriginalkiid"
    ],
    "channels": [],
-   "descricao": "Unlock the limited Twitch December item! You'll need to link your Twitch account with Wolvesville for this to work.",
-   "details_url": "https://wolvesville.com/",
-   "dono": "Wolvesville",
-   "end_at": "2026-12-28T23:59:59.999Z",
-   "game": "Wolvesville",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/615993466_IGDB-120x160.jpg",
-   "game_slug": "wolvesville",
-   "id": "93fd5df5-362c-4297-bd57-a13f870d3668",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/a61c3dd8-d7ee-465f-9329-c986bd4dfcdb.png",
-   "name": "December 2026",
+   "descricao": "Watch now to unlock exclusive rewards, including a Twitch Exclusive Emote! Each IGG ID can redeem the drops only once.",
+   "details_url": "https://event.igg.com/twitch/drops?code=vr_drops",
+   "dono": "IGG",
+   "end_at": "2026-12-29T02:59:59.999Z",
+   "game": "Viking Rise",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/987025231_IGDB-120x160.jpg",
+   "game_slug": "viking-rise",
+   "id": "beff41b4-e8ad-4a6e-b8ff-6c8a682f35a7",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/326af7b0-2e56-4a24-b044-8af7bb974fad.jpeg",
+   "name": "Twitch Drops",
    "requer_sub": false,
-   "required_minutes": 60,
-   "resgate": "assistir 1h",
+   "required_minutes": 15,
+   "resgate": "assistir 15 min",
    "reward_type": "game",
    "rewards": [
     {
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/501dde93-32cd-4d67-9cd6-de2c15ca8d07.png",
-     "minutes": 60,
-     "name": "Twitch mask",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e9c50ed9-18bf-4e4b-8c4f-5a8cd5063fb4.png",
+     "minutes": 15,
+     "name": "Speedup (3h) ",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/130ded95-02bd-4049-84d1-683696dd3517.png",
+     "minutes": 15,
+     "name": "Blessed Soulstone",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8f0c5178-6cab-431c-b4ff-75be38185aa6.png",
+     "minutes": 15,
+     "name": "Oracle Soulstone",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f23e77f4-32a6-4052-a29e-5b3debb0c9f0.png",
+     "minutes": 30,
+     "name": "Oracle Soulstone*3",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/81ee3c4c-6f5f-41ff-969f-fe4526cc2894.png",
+     "minutes": 30,
+     "name": "Ivoggers (Twitch Emote)",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/66d74512-1e12-4468-a8e5-5176a9b088e3.png",
+     "minutes": 30,
+     "name": "25 Honing Fruits",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/130ded95-02bd-4049-84d1-683696dd3517.png",
+     "minutes": 30,
+     "name": "Blessed Soulstone",
      "subs": 0,
      "type": "DIRECT_ENTITLEMENT"
     }
    ],
    "src": "twitch-gql",
-   "start_at": "2026-12-01T00:00:00Z",
+   "start_at": "2026-12-01T03:00:00Z",
    "status": "ACTIVE",
    "subs_necessarios": 0,
    "tipo_premio": "game",
    "vista_agora": false,
-   "visto_em": "2026-12-06T19:02:03Z"
-  },
-  {
-   "id": "beff41b4-e8ad-4a6e-b8ff-6c8a682f35a7",
-   "name": "Twitch Drops",
-   "status": "ACTIVE",
-   "start_at": "2026-12-01T03:00:00Z",
-   "end_at": "2026-12-29T02:59:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/326af7b0-2e56-4a24-b044-8af7bb974fad.jpeg",
-   "details_url": "https://event.igg.com/twitch/drops?code=vr_drops",
-   "game": "Viking Rise",
-   "game_slug": "viking-rise",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/987025231_IGDB-120x160.jpg",
-   "availability": "open",
-   "channels": [],
-   "canais_permitidos": 0,
-   "required_minutes": 15,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 15 min",
-   "reward_type": "game",
-   "tipo_premio": "game",
-   "rewards": [
-    {
-     "name": "Speedup (3h) ",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e9c50ed9-18bf-4e4b-8c4f-5a8cd5063fb4.png",
-     "minutes": 15,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Blessed Soulstone",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/130ded95-02bd-4049-84d1-683696dd3517.png",
-     "minutes": 15,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Oracle Soulstone",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8f0c5178-6cab-431c-b4ff-75be38185aa6.png",
-     "minutes": 15,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Oracle Soulstone*3",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f23e77f4-32a6-4052-a29e-5b3debb0c9f0.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Ivoggers (Twitch Emote)",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/81ee3c4c-6f5f-41ff-969f-fe4526cc2894.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "25 Honing Fruits",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/66d74512-1e12-4468-a8e5-5176a9b088e3.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Blessed Soulstone",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/130ded95-02bd-4049-84d1-683696dd3517.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    }
-   ],
-   "dono": "IGG",
-   "descricao": "Watch now to unlock exclusive rewards, including a Twitch Exclusive Emote! Each IGG ID can redeem the drops only once.",
-   "src": "twitch-gql",
-   "canais_vistos": [
-    "zeromizkun",
-    "theoriginalkiid"
-   ],
-   "canais_perguntados": 2,
-   "canais_na_categoria": 2,
-   "vista_agora": true,
    "visto_em": "2026-12-07T00:39:22Z"
   },
   {
-   "id": "23521202-1cbc-47cd-83a5-e33c905309b3",
-   "name": "Twitch Drops",
-   "status": "ACTIVE",
-   "start_at": "2026-12-01T08:15:24Z",
-   "end_at": "2026-12-29T08:14:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/f561db55-5333-458f-bd61-1fb4497f12e7.png",
-   "details_url": "https://event.igg.com/twitch/drops?code=dls_drops",
-   "game": "Doomsday: Last Survivors",
-   "game_slug": "doomsday-last-survivors",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/1102857083_IGDB-120x160.jpg",
    "availability": "open",
-   "channels": [],
+   "canais_na_categoria": 1,
+   "canais_perguntados": 1,
    "canais_permitidos": 0,
-   "required_minutes": 15,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 15 min",
-   "reward_type": "game",
-   "tipo_premio": "game",
-   "rewards": [
-    {
-     "name": "Gem",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9f487000-8fc2-4b6d-aa3f-b18ae7286f06.png",
-     "minutes": 15,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Advanced Search Map*1",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/bb3d7332-e53b-49f3-b5c3-40991d194b4a.png",
-     "minutes": 15,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "60min Speedup*1",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/cdc2c1d8-ce40-43dd-8183-4c6a29bb1522.png",
-     "minutes": 15,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "VIP EXP*1",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/38f8a7a8-28a4-4ef9-b8fa-59af3d9e399c.png",
-     "minutes": 15,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Gem",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9f487000-8fc2-4b6d-aa3f-b18ae7286f06.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Elite Hero Badge S*5",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e49b7d42-7d24-41cb-9051-abb1cdf19b54.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Battle Manual*5",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/5973ed5a-369e-456a-a36a-2ff88b273ac4.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Stamina Recovery I*5",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0dabdecf-5c82-4961-9c94-e1255bbd67b7.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Normal Search Map*2",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4dec7f68-6d68-4061-9f54-260cc5c2f315.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "5m Speedup*12",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d51c0708-e671-4631-81a6-695b73497c3c.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "67 Exclusive Emote",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1fef8a74-9a5b-4db0-aa90-21dbcbab07c7.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "VIP EXP*1",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/38f8a7a8-28a4-4ef9-b8fa-59af3d9e399c.png",
-     "minutes": 30,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    }
-   ],
-   "dono": "IGG",
-   "descricao": "Join our Drops to earn rewards and an exclusive Twitch 67 Emote! Each IGG ID can redeem the drops only once.",
-   "src": "twitch-gql",
    "canais_vistos": [
     "1kbreon"
    ],
-   "canais_perguntados": 1,
-   "canais_na_categoria": 1,
-   "vista_agora": true,
+   "channels": [],
+   "descricao": "Join our Drops to earn rewards and an exclusive Twitch 67 Emote! Each IGG ID can redeem the drops only once.",
+   "details_url": "https://event.igg.com/twitch/drops?code=dls_drops",
+   "dono": "IGG",
+   "end_at": "2026-12-29T08:14:59.999Z",
+   "game": "Doomsday: Last Survivors",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/1102857083_IGDB-120x160.jpg",
+   "game_slug": "doomsday-last-survivors",
+   "id": "23521202-1cbc-47cd-83a5-e33c905309b3",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/f561db55-5333-458f-bd61-1fb4497f12e7.png",
+   "name": "Twitch Drops",
+   "requer_sub": false,
+   "required_minutes": 15,
+   "resgate": "assistir 15 min",
+   "reward_type": "game",
+   "rewards": [
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9f487000-8fc2-4b6d-aa3f-b18ae7286f06.png",
+     "minutes": 15,
+     "name": "Gem",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/bb3d7332-e53b-49f3-b5c3-40991d194b4a.png",
+     "minutes": 15,
+     "name": "Advanced Search Map*1",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/cdc2c1d8-ce40-43dd-8183-4c6a29bb1522.png",
+     "minutes": 15,
+     "name": "60min Speedup*1",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/38f8a7a8-28a4-4ef9-b8fa-59af3d9e399c.png",
+     "minutes": 15,
+     "name": "VIP EXP*1",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9f487000-8fc2-4b6d-aa3f-b18ae7286f06.png",
+     "minutes": 30,
+     "name": "Gem",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e49b7d42-7d24-41cb-9051-abb1cdf19b54.png",
+     "minutes": 30,
+     "name": "Elite Hero Badge S*5",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/5973ed5a-369e-456a-a36a-2ff88b273ac4.png",
+     "minutes": 30,
+     "name": "Battle Manual*5",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0dabdecf-5c82-4961-9c94-e1255bbd67b7.png",
+     "minutes": 30,
+     "name": "Stamina Recovery I*5",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4dec7f68-6d68-4061-9f54-260cc5c2f315.png",
+     "minutes": 30,
+     "name": "Normal Search Map*2",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d51c0708-e671-4631-81a6-695b73497c3c.png",
+     "minutes": 30,
+     "name": "5m Speedup*12",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1fef8a74-9a5b-4db0-aa90-21dbcbab07c7.png",
+     "minutes": 30,
+     "name": "67 Exclusive Emote",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/38f8a7a8-28a4-4ef9-b8fa-59af3d9e399c.png",
+     "minutes": 30,
+     "name": "VIP EXP*1",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    }
+   ],
+   "src": "twitch-gql",
+   "start_at": "2026-12-01T08:15:24Z",
+   "status": "ACTIVE",
+   "subs_necessarios": 0,
+   "tipo_premio": "game",
+   "vista_agora": false,
    "visto_em": "2026-12-07T00:39:22Z"
   },
   {
@@ -3811,17 +3752,17 @@
    "descricao": "Watch 4 hours of World of Warcraft content while these Twitch Drops are active on any channel to earn the Cuddly Seafoam Grrgle.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "zackrawrr",
-    "sodapoppin",
-    "pikabooirl",
-    "feorblade",
-    "dustywhy",
-    "slyptachi"
+    "summit1g",
+    "metashi12",
+    "mcconnellret",
+    "sajkelolx",
+    "rongybabaa",
+    "siaotao5408"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 91,
+   "canais_na_categoria": 98,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "20889678-7396-420a-a100-b42dc438a18c",
@@ -3960,7 +3901,7 @@
    "canais_perguntados": 2,
    "canais_na_categoria": 2,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "5641536f-9fbe-4d11-83c8-856a6e76ff7f",
@@ -3995,15 +3936,15 @@
    "descricao": "ABI S8 Closed Beta Test is now live! To celebrate this Beta Test and MoreFun Studios Group’s 16th Anniversary, we’re bringing this exclusive Twitch Drops event featuring the MoreFun 16th Anniversary J",
    "src": "twitch-gql",
    "canais_vistos": [
-    "mozgoejka",
-    "tailzxp",
-    "sempahd",
-    "skz_drxz"
+    "the_iken",
+    "winnie_hun",
+    "xxjflynnxx",
+    "ntcarma"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 98,
+   "canais_na_categoria": 94,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "a79a772c-8bfd-48d4-8b15-7cc69dea601b",
@@ -4073,16 +4014,16 @@
    "descricao": "Between December 3 2026 and December 30 2026, watch any participating Voyagers of Nera streamer to earn rewards! For the Glider, subscribe to any Voyagers of Nera streamer to earn this reward.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "el_profedehistoria",
+    "sakuratsubasa",
+    "uglarvisk",
     "gabepprestes",
-    "itsavelyn",
-    "clarybb_",
-    "xampsonprime"
+    "amagiritami",
+    "itsavelyn"
    ],
    "canais_perguntados": 5,
    "canais_na_categoria": 5,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "availability": "open",
@@ -4199,62 +4140,14 @@
    "descricao": "This event runs as a series of consecutive Drops campaigns under the same name. Watch progress resets when each new campaign begins, but each reward can only be received once per account across all ca",
    "src": "twitch-gql",
    "canais_vistos": [
-    "acon2x",
-    "2stanky",
-    "xmaybenexttime",
-    "djfingerz8",
-    "fandabbydozzy",
-    "abooda980606"
+    "shoyu",
+    "irealtv",
+    "dembouz3879"
    ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 15,
+   "canais_perguntados": 3,
+   "canais_na_categoria": 3,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
-  },
-  {
-   "id": "9f52d581-7398-4b14-be3d-ed991983669a",
-   "name": "Fast53",
-   "status": "ACTIVE",
-   "start_at": "2026-12-04T08:00:00Z",
-   "end_at": "2026-12-07T07:59:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/d2e06f80-c889-4179-bf50-6895fbeec472.png",
-   "details_url": "https://help.twitch.tv/s/article/twitch-chat-badges-guide",
-   "game": "Fast53",
-   "game_slug": "fast53",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/617198044-120x160.jpg",
-   "availability": "open",
-   "channels": [],
-   "canais_permitidos": 0,
-   "required_minutes": 600,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 10h",
-   "reward_type": "platform",
-   "tipo_premio": "badge",
-   "rewards": [
-    {
-     "name": "Fast53",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/87033e40-f55e-4132-931c-f13acae13daa.png",
-     "minutes": 600,
-     "type": "BADGE",
-     "subs": 0
-    }
-   ],
-   "dono": "Twitch Gaming",
-   "descricao": "Tune into Ludwig's Fast53 to earn a badge.",
-   "src": "twitch-gql",
-   "canais_vistos": [
-    "ludwig",
-    "supertf",
-    "feinberg",
-    "r8y1",
-    "danslecloud",
-    "hutched"
-   ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 61,
-   "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "5acbe8a4-35f3-45c8-afaa-3f0483fd17bb",
@@ -4291,15 +4184,15 @@
    "canais_vistos": [
     "absoluteforcetv",
     "bravixgaming",
-    "ifadedcoffee",
-    "notonlymagicman",
+    "larakpaz",
+    "gamertripleh",
     "julyfps_",
-    "kaithehiredgun"
+    "ifadedcoffee"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 14,
+   "canais_na_categoria": 8,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "a1fbeb48-f98d-49d4-845c-9591328aae55",
@@ -4336,15 +4229,15 @@
    "canais_vistos": [
     "badgegets",
     "badgesdrops_",
-    "weedboysl__",
-    "jjurin",
-    "ryvkar",
-    "badgezvous"
+    "badgerewards",
+    "hvzfps",
+    "badgezvous",
+    "cafeequente"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 12,
+   "canais_na_categoria": 8,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "c5eb8beb-0b9b-4f2f-8cff-1081902a9bb9",
@@ -4387,16 +4280,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "juicerewards",
-    "informalmiku_",
     "eternityforcetv",
-    "loopplaytv",
-    "mad_midozzz",
-    "kelassus"
+    "flex1ka",
+    "juanwick3191",
+    "mactavish_ua",
+    "saharju"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 54,
+   "canais_na_categoria": 28,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "0dabe2d0-0e5b-4767-b744-e189ac6c2e12",
@@ -4431,17 +4324,17 @@
    "descricao": "There's never been a better time to return to RuneScape! Rediscover Gielinor with a Remastered Journey, a new Adventure Guide and a whole world of adventures waiting for you.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "thersguy",
+    "iamzandar",
     "oxoxotes",
-    "y0man",
-    "saafutheyo",
+    "droprealm",
+    "ilikeitdrygaming",
     "ovecchietti",
-    "steviestylez"
+    "shizuforever"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 44,
+   "canais_na_categoria": 19,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "691adb5d-30e9-4a7d-9698-db8dbc247a64",
@@ -4476,17 +4369,16 @@
    "descricao": "This badge was earned by subscribing or gifting a sub to a streamer in the Aion 2 category during the Season 2 launch!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "johnpal",
-    "jenny",
-    "hwades",
-    "rurizinhu",
-    "tiokakarotoo",
-    "skydalive"
+    "marymaybe",
+    "mattshew",
+    "sele_twitch",
+    "madamkaia",
+    "mrwafz"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 98,
+   "canais_na_categoria": 97,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "d11a2587-5c67-401e-b7d6-562e58b38f87",
@@ -4521,17 +4413,17 @@
    "descricao": "This badge was earned by subscribing or gifting a sub to a streamer in the Marvel Rivals category during Marvel Rivals' 2nd Anniversary!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "sypeh",
-    "dangermarin",
-    "amalee",
-    "2kkarla",
-    "mrrcartermaneee",
-    "okmasq"
+    "luckyzeal",
+    "toptierkid",
+    "guru",
+    "m3ani_57",
+    "king_reggiee",
+    "kuyamigs"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 98,
+   "canais_na_categoria": 99,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "13a969f7-79ee-449a-af24-d2ce90778eec",
@@ -4568,15 +4460,15 @@
    "canais_vistos": [
     "badgetracker",
     "badgestatus",
-    "dropbadges",
-    "blackguyicy",
-    "struggledawg12",
-    "leandromsp84"
+    "mcralphracing",
+    "sikordin",
+    "vxsl67",
+    "struggledawg12"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 30,
+   "canais_na_categoria": 25,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "4bec7bbe-d891-4fc2-b1e2-eb37ccb92e9a",
@@ -4611,23 +4503,23 @@
    "descricao": "This badge was earned by subscribing or gifting a sub to a streamer in select Capcom categories during Winter Drops Fest 2026!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "capcomfighters",
-    "punkdagod",
-    "wthamad",
-    "jharbii",
-    "glitchyame",
-    "quartodopanda",
-    "picchiavt",
-    "khaioni_",
-    "teknodotexe",
-    "octonous",
-    "kihimarie",
-    "dragonskinborn"
+    "mimiluckying",
+    "alex0920x",
+    "dingding248",
+    "azuma_kureza",
+    "baisenn7aotani",
+    "nicom256",
+    "senhoshi",
+    "nub3sock",
+    "a__t__r__a",
+    "badgehaven",
+    "noisyethersakura",
+    "nilyaruraito1"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 81,
+   "canais_na_categoria": 78,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "2408bac4-b783-41b3-bf73-51667089e31b",
@@ -4662,17 +4554,17 @@
    "descricao": "This badge was awarded to people who viewed any eligible channel in the Old School RuneScape category in December 2026 for one hour.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "b0aty",
-    "alfie",
-    "skillspecs",
-    "misstreelibrarian9199",
-    "rhodehouse68",
-    "pandazfps"
+    "westham",
+    "c_engineer",
+    "erires",
+    "gielinorbeats",
+    "jageri",
+    "butch_osrs"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 99,
+   "canais_na_categoria": 83,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "cb3735f2-9f18-4a14-a3b1-b3727e41f96e",
@@ -4708,14 +4600,15 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "thedropcreator",
-    "irranium",
-    "cel1984jr",
-    "mfknjoker000"
+    "happydropsgameplay",
+    "informalmiku_",
+    "doemiri",
+    "chainingmoss"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 73,
+   "canais_na_categoria": 42,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "6f59c27d-9c95-42fc-822a-b922c57f451a",
@@ -4757,17 +4650,17 @@
    "descricao": "We’re excited to bring a stocking full of goodies to Twitch Drops for Two Point Museum. With staff outfits, a Twitch purple pack and anniversary throwbacks.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "badgeforbadge",
-    "veyranova",
     "pokemonlover247",
-    "jstreamsbot",
+    "badgeforbadge",
+    "xicanmeow",
     "badges_hunter",
-    "venomranger1"
+    "baobabean",
+    "jstreamsbot"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 13,
+   "canais_na_categoria": 14,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "614327a0-43eb-4af0-ae41-4c28bdd9ab81",
@@ -4803,16 +4696,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "starlittlefps",
+    "shizukudayo_",
     "badgetobadge",
-    "mage_old",
-    "foxylettuce7414",
-    "gintaxis",
-    "sfpolo"
+    "monoear",
+    "sfpolo",
+    "feitmvp"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 20,
+   "canais_na_categoria": 15,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   },
   {
    "id": "371b719b-9b5f-4ebc-aef0-fd7e813c0110",
@@ -4848,16 +4741,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "krokoboss",
-    "captain_domo",
-    "vswed",
-    "despairedone",
-    "knackigebulu",
-    "the_applehead_"
+    "maxim",
+    "mitchriz",
+    "tomorrowsramblings",
+    "rjdbear",
+    "echtgianluca24"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 96,
+   "canais_na_categoria": 88,
    "vista_agora": true,
-   "visto_em": "2026-12-07T00:39:22Z"
+   "visto_em": "2026-12-07T08:49:25Z"
   }
  ],
  "badges": [
