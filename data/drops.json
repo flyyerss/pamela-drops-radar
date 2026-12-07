@@ -1,79 +1,28 @@
 {
- "updated_at": "2026-12-07T15:51:23Z",
+ "updated_at": "2026-12-07T16:07:24Z",
  "ok": true,
  "source": "twitch-gql",
- "source_updated": "2026-12-07T15:51:23Z",
+ "source_updated": "2026-12-07T16:07:24Z",
  "counts": {
   "total": 80,
   "upcoming": 0,
   "active": 80,
-  "game_drops": 67,
-  "platform": 13,
-  "badges": 2,
-  "fechadas_descartadas": 122,
-  "so_canais_escolhidos": 10,
-  "badges_de_canal": 112,
+  "game_drops": 66,
+  "platform": 14,
+  "badges": 3,
+  "fechadas_descartadas": 117,
+  "so_canais_escolhidos": 8,
+  "badges_de_canal": 109,
   "so_sub": 10,
   "sem_permissao_info": 0,
   "fora_da_lista": 0,
-  "categorias_olhadas": 198,
-  "categorias_com_drop": 124,
-  "canais_perguntados": 551,
-  "vistas_agora": 74,
+  "categorias_olhadas": 199,
+  "categorias_com_drop": 122,
+  "canais_perguntados": 550,
+  "vistas_agora": 73,
   "lembradas": 0
  },
  "campaigns": [
-  {
-   "id": "a50494c2-d29d-43b7-a627-09ab08e05a37",
-   "name": "Festive Token Store #3",
-   "status": "ACTIVE",
-   "start_at": "2026-12-04T16:00:00Z",
-   "end_at": "2026-12-07T15:59:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/aed65141-f269-4ea0-a91f-92be4cb2f17e.jpeg",
-   "details_url": "https://worldoftanks.eu/news/live-streams/festive-token-store-winter-2026/",
-   "game": "World of Tanks",
-   "game_slug": "world-of-tanks",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-120x160.jpg",
-   "availability": "open",
-   "channels": [],
-   "canais_permitidos": 0,
-   "required_minutes": 180,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 3h",
-   "reward_type": "game",
-   "tipo_premio": "game",
-   "rewards": [
-    {
-     "name": "10x Festive Tokens",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/cc1ec424-969a-4eae-8558-bb0ceaaccdf5.png",
-     "minutes": 180,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "5x directives",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7d32f62a-3dd2-4fcb-b77c-4f59edce1c02.png",
-     "minutes": 240,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    }
-   ],
-   "dono": "Wargaming",
-   "descricao": "Festive Token Store #3",
-   "src": "twitch-gql",
-   "canais_vistos": [
-    "quickybaby",
-    "mailand",
-    "bernd_99",
-    "gask1on",
-    "alex_bowdish"
-   ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 97,
-   "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
-  },
   {
    "id": "ed571b51-82f3-4208-b146-ed255574c083",
    "name": "MarbleFest - Dec'26-Day 7",
@@ -129,16 +78,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "pondy_wlrus",
-    "alkali",
-    "gizmoh_ok",
+    "supersahama",
+    "g00mba_gg",
+    "ufosextraterrestrialbeing",
     "globalgruvz_with_chaos",
-    "thebiglee",
-    "kindrelle"
+    "unangpiga"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 96,
+   "canais_na_categoria": 97,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "cccb1e44-71a6-4d18-b859-b12d115a4741",
@@ -173,13 +122,15 @@
    "descricao": "Twitch’e özel Rise Online Mobile Twitch Ödülleri elde etmek için talimatları tamamlayın.",
    "src": "twitch-gql",
    "canais_vistos": [
+    "ladyfortunax",
     "rhasty",
-    "isbraim"
+    "isbraim",
+    "nusretoyundaa"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 13,
+   "canais_na_categoria": 15,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "716e6743-2a6b-43d5-ac93-dcac90d35a5b",
@@ -223,7 +174,7 @@
    "canais_perguntados": 5,
    "canais_na_categoria": 5,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "be2b5dd9-cb17-43aa-b959-d2e3318df986",
@@ -279,17 +230,17 @@
    "descricao": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drop",
    "src": "twitch-gql",
    "canais_vistos": [
+    "cabolo",
     "rknashy",
     "develisha",
-    "maybekite_",
     "captain_ino",
-    "killaaaaaatv",
-    "spadea8805"
+    "dohblwko1",
+    "buxalo"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 10,
+   "canais_na_categoria": 11,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "3b5efb8c-82eb-4d65-8464-28fb779b27c3",
@@ -326,12 +277,13 @@
    "canais_vistos": [
     "divintysin79",
     "malbosaii2",
-    "thedevilmademed0it"
+    "thedevilmademed0it",
+    "hedvein"
    ],
-   "canais_perguntados": 3,
-   "canais_na_categoria": 3,
+   "canais_perguntados": 4,
+   "canais_na_categoria": 4,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "a6057a3f-d616-4530-8bf5-0a25d4eb7bcc",
@@ -374,16 +326,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "chuflocka",
-    "upandadam_gaming",
+    "iampopularstranger",
     "skimbooo23",
-    "thebigsparx",
-    "blackattack325",
-    "nyx2xncxmenac3"
+    "guapodinero",
+    "flymrmaxwell",
+    "crakrbeatr"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 100,
+   "canais_na_categoria": 98,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "ade435a6-7e3f-4b13-a118-8f7691b280de",
@@ -446,17 +398,17 @@
    "descricao": "Close out the end of the Reign of Talon strong with competitive drives! Watch your favorite streamers earn their Drives and earn up to 500 competitive points.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "kenki521",
     "august",
+    "commanderx",
     "iddqd",
-    "shampaaaa",
-    "snack2525",
-    "mi0uwu"
+    "veryveggie",
+    "xosrii",
+    "imfaylene_"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 94,
+   "canais_na_categoria": 97,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "bc7da44a-484c-4032-9711-d1cef5cb6759",
@@ -491,14 +443,14 @@
    "descricao": "Earn exclusive rewards by watching Albion Online livestreams!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "darroyo",
-    "frank52433",
-    "rrageman"
+    "2keyboardbroken",
+    "jorgeartzero",
+    "lordluuh"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 87,
+   "canais_na_categoria": 94,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "c79d3f2b-2443-489d-bce7-1356b6bbe9dc",
@@ -643,7 +595,7 @@
    "canais_perguntados": 1,
    "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "70cabf1d-ca6a-40a6-a7e2-615ff7f1f82e",
@@ -681,14 +633,14 @@
     "zethiann",
     "mrrapolas",
     "animal_dylan",
-    "kozzy1347",
-    "z3r0_nick",
-    "k3wld3wd"
+    "v4ierx",
+    "clam147",
+    "gloom_s"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 96,
+   "canais_na_categoria": 98,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "c967b125-94ba-4b34-831b-d0e2974fdc3b",
@@ -763,7 +715,7 @@
    "canais_perguntados": 1,
    "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "9dcc3754-3e5f-4b9d-b6c8-fd5e34c5d46c",
@@ -821,15 +773,15 @@
    "canais_vistos": [
     "slimwot",
     "patton45",
-    "chin_kusa",
-    "hendersone8",
+    "dreddsknight",
+    "xxxwhitedevilxx",
     "stark_vision",
-    "paradox01190"
+    "reloadtv"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 13,
+   "canais_na_categoria": 15,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "7e1f3c88-d8d0-4f12-95e3-0f4ce82c433d",
@@ -911,7 +863,7 @@
    "canais_perguntados": 1,
    "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "60db69f2-75b5-45c6-8edd-28721d8a038e",
@@ -967,17 +919,17 @@
    "descricao": "Watch stream to earn in-game rewards. Before connecting your accounts, go to [Mahjong Soul > Settings > Other > User Center] to confirm your bound email address. More detailed information about Twitch",
    "src": "twitch-gql",
    "canais_vistos": [
-    "lelavt",
+    "yoine_akatsuki",
     "mima_radio",
     "kaname_online",
-    "minufufu",
-    "danku_mj",
+    "taiki_no1",
+    "matukado_syouga",
     "bang03108"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 25,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "a0a98fc0-ccc4-435c-bff4-877b5dc33902",
@@ -1041,16 +993,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "enviosity",
-    "nkenze",
     "belialhsr",
-    "queentintilla",
-    "rencat_1482",
-    "entityslendy"
+    "nkenze",
+    "entityslendy",
+    "ranmaru090",
+    "rencat_1482"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 51,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "796cabac-16a9-4d35-8efa-42394b7fe926",
@@ -1085,17 +1037,17 @@
    "descricao": "Rayman Legends Retold Launch is here! To celebrate, tune in to get an exclusive item: Kung Foot Collector Ball — 1 hour of watch time",
    "src": "twitch-gql",
    "canais_vistos": [
-    "jorantheviking",
-    "yourmotherisafish",
-    "danzucatv",
-    "lil_aanna_",
+    "misterjday",
+    "benoitdx9",
+    "spikevegeta",
     "eigeigeus",
-    "inktoonist"
+    "yolexray",
+    "hollowitz"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 40,
+   "canais_na_categoria": 51,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "628c947f-c66c-420e-ba40-851d6f41bf87",
@@ -1196,14 +1148,14 @@
     "bearki",
     "tyyplays",
     "credard",
-    "win5l0w",
-    "techno1viking",
-    "ablackhawka"
+    "cmdr_blair",
+    "sigostream",
+    "techno1viking"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 65,
+   "canais_na_categoria": 73,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "101c5286-f541-4183-bfa7-dd8eea691ed9",
@@ -1262,14 +1214,14 @@
     "itzthegreek",
     "airin_volchik",
     "moonglitta",
-    "kagenoshukun",
-    "nerdsragettv",
-    "warcanixd"
+    "hakka2525",
+    "chippychero",
+    "fyreflarevt"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 29,
+   "canais_na_categoria": 31,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "e1feed03-ea2e-4471-804c-98ae50bc2e18",
@@ -1320,15 +1272,15 @@
    "canais_vistos": [
     "jaraypunto",
     "ika85",
+    "tahtartv",
     "keefnnugz",
     "swarthygentleman72",
-    "tahtartv",
     "snegowik05"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 6,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "64081a54-0670-4d58-9e02-d208468f546e",
@@ -1385,13 +1337,12 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "kekbi77",
-    "jentoritto",
     "johanjl_07"
    ],
-   "canais_perguntados": 3,
-   "canais_na_categoria": 3,
+   "canais_perguntados": 2,
+   "canais_na_categoria": 2,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "21cf91ef-20d7-11f0-ac3d-0a58a9feac02",
@@ -1455,16 +1406,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "maliwan",
-    "nexergames",
     "ytgiul",
-    "allkse",
+    "s4ninha",
     "xlrsystem",
-    "rayhan354"
+    "kiyose7431",
+    "v4meji"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 100,
+   "canais_na_categoria": 94,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "availability": "open",
@@ -1597,12 +1548,13 @@
    "canais_vistos": [
     "ark_kage",
     "lefroggy08",
+    "shadowdemon930",
     "fratleyfaust"
    ],
-   "canais_perguntados": 3,
-   "canais_na_categoria": 3,
+   "canais_perguntados": 4,
+   "canais_na_categoria": 4,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "8c296bbf-0a33-4368-bdfe-2f3fbb5654b8",
@@ -1642,7 +1594,7 @@
    "canais_perguntados": 1,
    "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "feb3deed-ad52-46f0-b102-65bfe3c8e3ce",
@@ -1688,13 +1640,13 @@
     "carbinecarlito",
     "meduzkoo",
     "lordfatratt",
-    "videogenes",
-    "schr3mmy"
+    "zerosjapos",
+    "eltrut555"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 49,
+   "canais_na_categoria": 51,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "availability": "open",
@@ -1790,16 +1742,17 @@
    "descricao": "• Смотрите прямые трансляции в категории Mir korabley и получайте боевые задачи прямо в игре. • Подробности на портале «Мир кораблей».",
    "src": "twitch-gql",
    "canais_vistos": [
+    "lesya_meow_queen",
     "me4tatelnica_irina",
     "the_cryjlb",
-    "bratanhik",
-    "s_a_n_4_e_z_19",
-    "kuc__kuc"
+    "spawnhellll",
+    "kuc__kuc",
+    "maratt777"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 16,
+   "canais_na_categoria": 14,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "55fd2e54-b491-41e8-acb9-0c7f503d5aa3",
@@ -1870,16 +1823,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "mirukuforce",
+    "aroraanshu",
     "tian_0301",
-    "captainasid",
+    "mchr0n1c4l",
     "wwmthiencan",
-    "myanh2301",
-    "naivesee"
+    "myanh2301"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 66,
+   "canais_na_categoria": 67,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "83099cc5-d7c4-48f5-86ff-88576ca784ef",
@@ -1949,17 +1902,17 @@
    "descricao": "Is your Twitch account connected to your Kabam ID?  Make sure you do that right away before claiming any rewards!  We'll see you..   In.. The...  Battlerealm!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "aamirtausif",
+    "ham_real",
     "infinityrivals",
-    "officialartox",
-    "darwin_elo",
+    "mdttrader",
     "hbc_game",
+    "perweenmarvel",
     "flexi_mcoc"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 19,
+   "canais_na_categoria": 22,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "5fa9496e-38d4-48be-a88f-2496720f808b",
@@ -2034,7 +1987,7 @@
    "canais_perguntados": 1,
    "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "600cfd2e-67e5-4d40-a16b-96f06506217c",
@@ -2115,13 +2068,13 @@
     "adaptingx",
     "soloortroll",
     "purexhustle92",
-    "sillyandfat",
-    "majuni91"
+    "okkolii",
+    "uhhnemic"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 56,
+   "canais_na_categoria": 63,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "availability": "open",
@@ -2241,14 +2194,14 @@
     "lunateac",
     "dakieksde",
     "urqueeen",
-    "bernd129",
-    "kuupasta89",
-    "bigloutv"
+    "vitalyalala2",
+    "fff4de",
+    "tea_man88"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 67,
+   "canais_na_categoria": 75,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "44a3ea4d-6bd9-4079-9784-c44ae8ffb1d9",
@@ -2307,13 +2260,14 @@
     "shinyeevee27",
     "hypefawx",
     "steven_poole68",
+    "datdaddyzaddy",
     "loulabelle94",
     "ambress13"
    ],
-   "canais_perguntados": 5,
-   "canais_na_categoria": 5,
+   "canais_perguntados": 6,
+   "canais_na_categoria": 6,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "03b4ee27-3aac-4d60-98f2-fb7225337744",
@@ -2352,13 +2306,13 @@
     "bexvalentine",
     "theharryn",
     "mana_n_00",
-    "scz_one",
-    "xleb_52"
+    "kimokeo_vt",
+    "zyberian9"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 20,
+   "canais_na_categoria": 24,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "9e32d1c4-7244-4de8-b042-d762f7efa20f",
@@ -2419,7 +2373,7 @@
    "canais_perguntados": 1,
    "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "e13d208b-37ec-4876-b8dd-3d86396885c5",
@@ -2461,12 +2415,13 @@
    "descricao": "From 12 p.m. (Paris time) on Monday, December 7, to 11:59 p.m. on Sunday, December 13, log in to Twitch to get your Ebony tokens!  The idea is simple: Watch 1 hour of streaming in the DOFUS, DOFUS Tou",
    "src": "twitch-gql",
    "canais_vistos": [
-    "abbaspoururjfhfh"
+    "abbaspoururjfhfh",
+    "lionyx83"
    ],
-   "canais_perguntados": 1,
-   "canais_na_categoria": 1,
+   "canais_perguntados": 2,
+   "canais_na_categoria": 2,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "322d474e-d992-4c06-b906-81623587422f",
@@ -2511,14 +2466,14 @@
     "humility",
     "huzounet",
     "barbe___douce",
-    "chommeurdeluxe",
     "zilyaste",
-    "drophouse21"
+    "drophouse21",
+    "hinae__"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 51,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "900aa8cf-51f4-41d8-8bfd-291d20dbdc55",
@@ -2562,15 +2517,15 @@
    "canais_vistos": [
     "ymoka",
     "liwanol",
-    "yuussa",
-    "tsofio",
-    "le_joueur_random",
-    "deusrhog"
+    "saasoulive",
+    "oldrigolo",
+    "huecotv",
+    "nadi_no_mi"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 10,
+   "canais_na_categoria": 11,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "4883084e-27eb-4dfb-93b0-52acd5367484",
@@ -2624,7 +2579,7 @@
    "canais_perguntados": 1,
    "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "1deb1a0c-1d43-4808-b433-d43b5ef0ee12",
@@ -2693,7 +2648,7 @@
    "canais_perguntados": 2,
    "canais_na_categoria": 2,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "7a921d62-4a6a-41a5-83df-2aa71e49c89f",
@@ -2729,15 +2684,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "shipbroman",
+    "narakabladepoint",
     "cyberdesecrator",
+    "blamecanada3",
     "cv3tozap",
-    "lasy_cat",
     "yyeqiuu"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 22,
+   "canais_na_categoria": 23,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "ca4a8326-ec39-4203-a12d-aeb84b9fa6ff",
@@ -2775,14 +2731,14 @@
     "semperturtle",
     "colaswtor",
     "trekyswtor",
-    "realmillenniumgroup",
+    "legacyorgana",
     "firetrek",
     "fivestarlemon"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 7,
+   "canais_na_categoria": 12,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "dd930dcd-2a02-4d19-aef9-b94a4c297dd4",
@@ -2820,14 +2776,14 @@
     "rob2628",
     "wudijo",
     "annacakelive",
+    "bloodfang_great",
     "solnechniyre6enok",
-    "illectricbob",
-    "diablo_9_9_9"
+    "diego20218_gc"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 95,
+   "canais_na_categoria": 98,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "f9a1b3f2-57c7-42b4-afa3-675c1354a8f0",
@@ -2877,87 +2833,86 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "kimi_jojo69",
-    "yosantino",
     "bebop_munny"
    ],
-   "canais_perguntados": 3,
-   "canais_na_categoria": 3,
+   "canais_perguntados": 2,
+   "canais_na_categoria": 2,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
-   "id": "fc3593f1-d0b8-40f6-88ef-e407f4dc4877",
-   "name": "Poco Loco Holiday Drops",
-   "status": "ACTIVE",
-   "start_at": "2026-11-20T15:00:00Z",
-   "end_at": "2026-12-18T14:59:59.999Z",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/549e1e95-5240-4cc0-a181-fea1b7929c25.png",
-   "details_url": "https://pocoloco.app/",
-   "game": "Poco Loco",
-   "game_slug": "poco-loco",
-   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/926558106_IGDB-120x160.jpg",
    "availability": "open",
-   "channels": [],
+   "canais_na_categoria": 1,
+   "canais_perguntados": 1,
    "canais_permitidos": 0,
-   "required_minutes": 60,
-   "requer_sub": false,
-   "subs_necessarios": 0,
-   "resgate": "assistir 1h",
-   "reward_type": "game",
-   "tipo_premio": "game",
-   "rewards": [
-    {
-     "name": "50 PocoPoints",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3d84e1d5-e299-49fe-9dbb-6b4f65f3c63d.png",
-     "minutes": 60,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "100 PocoPoints",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c948b5c4-06ac-411e-97cc-90bce1a586c7.png",
-     "minutes": 120,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "200 PocoPoints",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0dbb8177-9d47-4cc2-a124-5170a6cf26c0.png",
-     "minutes": 240,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "350 PocoPoints",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/bc1bb47e-03ef-468a-958b-e97e6769fdf9.png",
-     "minutes": 480,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "Glurple",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6dccda31-7013-4c33-bc87-08b66505044c.png",
-     "minutes": 720,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    },
-    {
-     "name": "500 PocoPoints",
-     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4bbb33a1-a0f8-4b0f-9838-2a721673e76a.png",
-     "minutes": 900,
-     "type": "DIRECT_ENTITLEMENT",
-     "subs": 0
-    }
-   ],
-   "dono": "BrokenChairMedia",
-   "descricao": "Watch participating Poco Loco streams to earn PocoPoints and unlock Glurple, a deep purple glitter finish for every vehicle. Claim each reward in your Twitch Drops Inventory and connect your Twitch ac",
-   "src": "twitch-gql",
    "canais_vistos": [
     "texastime_"
    ],
-   "canais_perguntados": 1,
-   "canais_na_categoria": 1,
-   "vista_agora": true,
+   "channels": [],
+   "descricao": "Watch participating Poco Loco streams to earn PocoPoints and unlock Glurple, a deep purple glitter finish for every vehicle. Claim each reward in your Twitch Drops Inventory and connect your Twitch ac",
+   "details_url": "https://pocoloco.app/",
+   "dono": "BrokenChairMedia",
+   "end_at": "2026-12-18T14:59:59.999Z",
+   "game": "Poco Loco",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/926558106_IGDB-120x160.jpg",
+   "game_slug": "poco-loco",
+   "id": "fc3593f1-d0b8-40f6-88ef-e407f4dc4877",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/549e1e95-5240-4cc0-a181-fea1b7929c25.png",
+   "name": "Poco Loco Holiday Drops",
+   "requer_sub": false,
+   "required_minutes": 60,
+   "resgate": "assistir 1h",
+   "reward_type": "game",
+   "rewards": [
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3d84e1d5-e299-49fe-9dbb-6b4f65f3c63d.png",
+     "minutes": 60,
+     "name": "50 PocoPoints",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c948b5c4-06ac-411e-97cc-90bce1a586c7.png",
+     "minutes": 120,
+     "name": "100 PocoPoints",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0dbb8177-9d47-4cc2-a124-5170a6cf26c0.png",
+     "minutes": 240,
+     "name": "200 PocoPoints",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/bc1bb47e-03ef-468a-958b-e97e6769fdf9.png",
+     "minutes": 480,
+     "name": "350 PocoPoints",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6dccda31-7013-4c33-bc87-08b66505044c.png",
+     "minutes": 720,
+     "name": "Glurple",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    },
+    {
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4bbb33a1-a0f8-4b0f-9838-2a721673e76a.png",
+     "minutes": 900,
+     "name": "500 PocoPoints",
+     "subs": 0,
+     "type": "DIRECT_ENTITLEMENT"
+    }
+   ],
+   "src": "twitch-gql",
+   "start_at": "2026-11-20T15:00:00Z",
+   "status": "ACTIVE",
+   "subs_necessarios": 0,
+   "tipo_premio": "game",
+   "vista_agora": false,
    "visto_em": "2026-12-07T15:51:23Z"
   },
   {
@@ -2994,16 +2949,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "darknikoff",
+    "lildjeyy1",
     "leissik",
-    "bbreadman",
-    "charlyzvttv",
     "cocone0308",
-    "zurkley"
+    "elenkattv",
+    "charlyzvttv"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 100,
+   "canais_na_categoria": 93,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "be0dd572-c2ba-4c48-95d6-f45bceb98cea",
@@ -3044,7 +2999,7 @@
    "canais_perguntados": 2,
    "canais_na_categoria": 2,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "320e921c-b221-4b31-ad50-3bd771164bc6",
@@ -3093,14 +3048,14 @@
    "descricao": "We celebrate the release of the new Sisters Novitiate Class by having the Protector of Tertium Veteran Gear available once again!",
    "src": "twitch-gql",
    "canais_vistos": [
-    "tatenashiiii",
-    "bunset_",
-    "linuxingame"
+    "thetreety",
+    "domemon",
+    "makynita"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 97,
+   "canais_na_categoria": 94,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "55b465d9-9e42-4720-a626-6abc6977eb24",
@@ -3149,17 +3104,17 @@
    "descricao": "Earn exclusive Twitch Drops by watching any channel streaming Dead by Daylight between November 24 - December 31 to celebrate the release of the new Terrifier Chapter.",
    "src": "twitch-gql",
    "canais_vistos": [
+    "gocchanmikey",
     "knightlight",
     "thekller",
-    "jbug",
-    "yvonne_lady",
-    "bobsurross",
-    "maewlham"
+    "iamkrobs",
+    "yaya_9_",
+    "bobsurross"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 90,
+   "canais_na_categoria": 88,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "523c63f8-d18c-4cad-8ca6-ad2500fee934",
@@ -3223,16 +3178,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "kukkikaze",
-    "seika",
     "renafenrir",
-    "isnowsakurai",
-    "imperialdra",
-    "ezio_da_firenze____"
+    "seika",
+    "tenko_sensey",
+    "teecide",
+    "kaki_herz"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 45,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "01ea8f5f-9a33-4218-94cb-71169aeecf55",
@@ -3298,14 +3253,14 @@
     "nielnieh345",
     "nexus_shiyu",
     "14studio",
-    "yoshikii_ow",
-    "moonstarwolfievt",
-    "raviiiit"
+    "volvashik",
+    "nevaran",
+    "elf_4649"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 97,
+   "canais_na_categoria": 88,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "a67d3f57-02bd-4b1e-817a-fa917c9c8f90",
@@ -3377,15 +3332,15 @@
    "canais_vistos": [
     "nekobabyvt",
     "kirayuzu",
-    "ruichan8cry",
+    "matt_wh0",
     "oldschoolmillennialgamer",
     "spouderentvods",
     "jacecoronado21"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 30,
+   "canais_na_categoria": 33,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "d0fca13c-f7cb-4256-9679-29cfa858411c",
@@ -3463,16 +3418,15 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "lumiiniere",
-    "ice_s2__",
-    "chocotinch",
+    "dropscopetv",
     "ririna2510",
     "cokeon_gaming",
-    "ugym_tv"
+    "queenbae01"
    ],
-   "canais_perguntados": 6,
-   "canais_na_categoria": 7,
+   "canais_perguntados": 5,
+   "canais_na_categoria": 5,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "81832932-b560-4727-9fb3-5526f44c3815",
@@ -3529,14 +3483,13 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "elodiieplays",
-    "ikia87",
     "kokjiko",
     "ratcaille_officiel"
    ],
-   "canais_perguntados": 4,
-   "canais_na_categoria": 4,
+   "canais_perguntados": 3,
+   "canais_na_categoria": 3,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "availability": "open",
@@ -3702,7 +3655,7 @@
    "canais_perguntados": 1,
    "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "93fd5df5-362c-4297-bd57-a13f870d3668",
@@ -3742,7 +3695,7 @@
    "canais_perguntados": 1,
    "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "availability": "open",
@@ -3942,7 +3895,7 @@
    "canais_perguntados": 1,
    "canais_na_categoria": 1,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "a4c78771-96ba-4ab4-83c9-830129320e4e",
@@ -3980,14 +3933,14 @@
     "payo",
     "shobek",
     "sunglitters",
-    "thrillz",
     "m1ke_name",
-    "darceyxc"
+    "dailyshuffle",
+    "vickmantwo"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 96,
+   "canais_na_categoria": 95,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "20889678-7396-420a-a100-b42dc438a18c",
@@ -4126,7 +4079,7 @@
    "canais_perguntados": 2,
    "canais_na_categoria": 2,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "5641536f-9fbe-4d11-83c8-856a6e76ff7f",
@@ -4162,14 +4115,14 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "off_kuka358",
-    "thejylykky",
-    "not5iftyeight",
-    "adamaiden98"
+    "gambiey",
+    "thenoprada",
+    "c01dbeer"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 98,
+   "canais_na_categoria": 99,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "a79a772c-8bfd-48d4-8b15-7cc69dea601b",
@@ -4248,7 +4201,7 @@
    "canais_perguntados": 5,
    "canais_na_categoria": 5,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "availability": "open",
@@ -4367,12 +4320,13 @@
    "canais_vistos": [
     "nextik666",
     "evtush_v",
-    "darketernell"
+    "darketernell",
+    "zuluameise"
    ],
-   "canais_perguntados": 3,
-   "canais_na_categoria": 3,
+   "canais_perguntados": 4,
+   "canais_na_categoria": 4,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "5acbe8a4-35f3-45c8-afaa-3f0483fd17bb",
@@ -4410,14 +4364,14 @@
     "absoluteforcetv",
     "bravixgaming",
     "larakpaz",
+    "mindpowerz117",
     "astrakaylani",
-    "poetalouco",
     "shironekoneru"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 17,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "a1fbeb48-f98d-49d4-845c-9591328aae55",
@@ -4455,14 +4409,14 @@
     "badgegets",
     "badgesdrops_",
     "badgerewards",
-    "antone_l",
-    "cafeequente",
+    "lb000gie",
+    "starfoxyzero",
     "badgezvous"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 10,
+   "canais_na_categoria": 12,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "c5eb8beb-0b9b-4f2f-8cff-1081902a9bb9",
@@ -4507,14 +4461,14 @@
     "juicerewards",
     "vicky_spleen",
     "hannahxlea",
-    "ponsiu_",
-    "kyuubizockt",
-    "ardwil"
+    "therayz0redge",
+    "temperedoil",
+    "badgecatch"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 71,
+   "canais_na_categoria": 77,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "0dabe2d0-0e5b-4767-b744-e189ac6c2e12",
@@ -4552,14 +4506,14 @@
     "wazzy",
     "only_trails",
     "liaannie",
-    "kween_of_you",
+    "dj_jusa",
     "ulbo3",
     "ovecchietti"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 33,
+   "canais_na_categoria": 34,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "691adb5d-30e9-4a7d-9698-db8dbc247a64",
@@ -4597,14 +4551,14 @@
     "arthars",
     "syaruru3",
     "hwades",
-    "zacsprime",
-    "bakashiniji",
+    "punisherq8y",
+    "luciaheals",
     "n1trbl4"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 95,
+   "canais_na_categoria": 96,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "d11a2587-5c67-401e-b7d6-562e58b38f87",
@@ -4640,16 +4594,16 @@
    "src": "twitch-gql",
    "canais_vistos": [
     "kragiee",
-    "therealkyzen",
     "somjuu",
-    "alligatorfuneral",
-    "herothx",
-    "pewpewplushie"
+    "therealkyzen",
+    "softietv",
+    "truewes",
+    "sekaar"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 99,
+   "canais_na_categoria": 95,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "13a969f7-79ee-449a-af24-d2ce90778eec",
@@ -4687,14 +4641,14 @@
     "badgetracker",
     "badgestatus",
     "baddgesalert",
-    "nausek",
-    "eliteracing_global",
-    "leandromsp84"
+    "meistercalvin",
+    "badbull1990",
+    "eliteracing_global"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 32,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "4bec7bbe-d891-4fc2-b1e2-eb37ccb92e9a",
@@ -4732,20 +4686,20 @@
     "p1lepe1el1",
     "uzra",
     "qttsix",
-    "qnoses",
-    "b4lance_",
-    "eurostep__",
-    "brownpoizon",
+    "adieup",
+    "kokekokkouko",
+    "k4zu_litp",
     "daa130",
     "seigverchill",
-    "tbsaber",
+    "misaki_o_o",
     "soukyoprincess",
-    "shaura_ann"
+    "badgehaven",
+    "k1w1depresso"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 98,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "2408bac4-b783-41b3-bf73-51667089e31b",
@@ -4780,17 +4734,17 @@
    "descricao": "This badge was awarded to people who viewed any eligible channel in the Old School RuneScape category in December 2026 for one hour.",
    "src": "twitch-gql",
    "canais_vistos": [
-    "dino_xx",
     "sick_nerd",
     "b0aty",
-    "maurexe_",
-    "irondeems",
-    "nacho_dante"
+    "dino_xx",
+    "wildbill86420",
+    "squire_levy",
+    "blendxp"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 99,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "cb3735f2-9f18-4a14-a3b1-b3727e41f96e",
@@ -4827,12 +4781,13 @@
    "canais_vistos": [
     "thedropcreator",
     "retroprofrank",
-    "irranium"
+    "irranium",
+    "bloodbrother2k1"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 69,
+   "canais_na_categoria": 63,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "6f59c27d-9c95-42fc-822a-b922c57f451a",
@@ -4878,13 +4833,13 @@
     "badgeforbadge",
     "veyranova",
     "jstreamsbot",
-    "lb000gie",
+    "baobabean",
     "badges_hunter"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 16,
+   "canais_na_categoria": 15,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "614327a0-43eb-4af0-ae41-4c28bdd9ab81",
@@ -4922,14 +4877,14 @@
     "wiliamkpaz",
     "r20cs",
     "starlittlefps",
-    "pandaflk",
     "pupilobadges",
+    "yuriwut",
     "feitmvp"
    ],
    "canais_perguntados": 6,
-   "canais_na_categoria": 15,
+   "canais_na_categoria": 16,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   },
   {
    "id": "371b719b-9b5f-4ebc-aef0-fd7e813c0110",
@@ -4967,17 +4922,71 @@
     "badging247",
     "yui2d",
     "badgecollectors",
-    "soul_fiirst",
-    "doudouetbeboutv",
-    "dxxxrkkk"
+    "i_love_gundyr",
+    "maslo452",
+    "ayoub_wj"
+   ],
+   "canais_perguntados": 6,
+   "canais_na_categoria": 96,
+   "vista_agora": true,
+   "visto_em": "2026-12-07T16:07:24Z"
+  },
+  {
+   "id": "2ada2729-a6da-4413-b286-5184fcbe6992",
+   "name": "WoT Holiday Ops 2027",
+   "status": "ACTIVE",
+   "start_at": "2026-12-04T17:00:00Z",
+   "end_at": "2027-01-01T16:59:59.999Z",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/f9cfc1d9-4318-408f-9661-9c438b13fa6c.png",
+   "details_url": "https://help.twitch.tv/s/article/how-to-use-emotes",
+   "game": "World of Tanks",
+   "game_slug": "world-of-tanks",
+   "game_box": "https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-120x160.jpg",
+   "availability": "open",
+   "channels": [],
+   "canais_permitidos": 0,
+   "required_minutes": 15,
+   "requer_sub": false,
+   "subs_necessarios": 0,
+   "resgate": "assistir 15 min",
+   "reward_type": "platform",
+   "tipo_premio": "platform",
+   "rewards": [
+    {
+     "name": "WoTSteve",
+     "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6e0493de-4834-43e0-979b-f2d65726076d.png",
+     "minutes": 15,
+     "type": "EMOTE",
+     "subs": 0
+    }
+   ],
+   "dono": "Twitch Gaming",
+   "descricao": "Watch any World of Tanks stream for 15 minutes to unlock the WoTSteve emote for a limited time.",
+   "src": "twitch-gql",
+   "canais_vistos": [
+    "quickybaby",
+    "mailand",
+    "gask1on",
+    "diz_an",
+    "mary13_13"
    ],
    "canais_perguntados": 6,
    "canais_na_categoria": 94,
    "vista_agora": true,
-   "visto_em": "2026-12-07T15:51:23Z"
+   "visto_em": "2026-12-07T16:07:24Z"
   }
  ],
  "badges": [
+  {
+   "title": "Arc Raiders",
+   "start_at": "2026-12-08T11:00:00Z",
+   "end_at": "2027-01-05T10:59:00Z",
+   "note": null,
+   "images": [
+    "https://static-cdn.jtvnw.net/badges/v1/b8bfa57c-71ca-42d8-bad9-67f43285fb93/3",
+    "https://static-cdn.jtvnw.net/badges/v1/27ebe6aa-19bd-4d53-bf1e-3e3f12d50f3e/3"
+   ]
+  },
   {
    "title": "RuneScape: Dragonwilds",
    "start_at": "2026-12-08T12:00:00Z",
